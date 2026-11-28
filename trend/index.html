@@ -112,7 +112,7 @@ var items=[],view=[],cat='전체',cur=-1;
 var $=function(id){return document.getElementById(id)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function ytId(u){var m=String(u).match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/);return m?m[1]:null}
-function igPath(u){var m=String(u).match(/instagram\.com\/(p|reel|tv)\/([\w-]+)/);return m?m[1]+'/'+m[2]:null}
+function igPath(u){var m=String(u).match(/instagram\.com\/(p|reels?|tv)\/([\w-]+)/);return m?m[1].replace("reels","reel")+'/'+m[2]:null}
 function thumb(it){
   if(it.thumb)return it.thumb;
   if(it.source==='youtube'){var y=ytId(it.url);if(y)return 'https://i.ytimg.com/vi/'+y+'/hqdefault.jpg'}
