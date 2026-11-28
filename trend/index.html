@@ -39,7 +39,7 @@ main{padding:18px var(--pad) 80px}
 .card .src{position:absolute;top:10px;left:10px;font-size:11px;font-weight:700;letter-spacing:.04em;background:rgba(0,0,0,.55);padding:4px 8px;border-radius:4px}
 .card .cat{position:absolute;top:10px;right:10px;font-size:11px;font-weight:600;background:rgba(255,255,255,.9);color:#000;padding:4px 8px;border-radius:4px}
 .card .tt{position:absolute;left:12px;right:12px;bottom:12px;font-size:clamp(14px,1.25vw,18px);font-weight:700;line-height:1.35;letter-spacing:-.02em;text-shadow:0 1px 8px rgba(0,0,0,.4)}
-.card .noimg{position:absolute;inset:0;display:grid;place-items:center;font-size:12px;color:#777}
+.card .noimg{position:absolute;inset:0;background:#151515}
 .empty{padding:80px 0;text-align:center;color:var(--g1);font-size:16px;line-height:1.8}
 /* detail */
 .dv{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.82);display:none;overflow-y:auto}
@@ -138,7 +138,7 @@ function render(){
   });
   $('grid').innerHTML=view.map(function(it,i){
     var t=thumb(it);
-    return '<button class="card" data-i="'+i+'">'+(t?'<img loading="lazy" src="'+esc(t)+'" alt="">':'<span class="noimg">이미지 없음</span>')+
+    return '<button class="card" data-i="'+i+'">'+(t?'<img loading="lazy" src="'+esc(t)+'" alt="">':'<span class="noimg"></span>')+
       '<span class="sh"></span><span class="src">'+(SRC[it.source]||'WEB')+'</span><span class="cat">'+esc(it.cat)+'</span><span class="tt">'+esc(it.title)+'</span></button>';
   }).join('');
   $('empty').hidden=view.length>0;
