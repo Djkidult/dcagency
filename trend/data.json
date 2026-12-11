@@ -4,7 +4,7 @@
    "id": "Dck96s9vnL0",
    "source": "instagram",
    "url": "https://www.instagram.com/reel/Dck96s9vnL0/",
-   "thumb": "img/Dck96s9vnL0.jpg",
+   "thumb": "img/Dck96s9vnL0/1.jpg",
    "title": "15분 만에 머릿속 맑아지는 가로수길 무료 브레인 사우나",
    "account": "@woody_oo",
    "place": "에가 브레인 하우스 · 압구정로8길 3 (가로수길)",
@@ -23,13 +23,17 @@
     "1층 리추얼 바에서 향 입힌 수건으로 시작하고, 지하로 내려가 스마트폰을 내려놓은 채 빛·소리·온도·향으로 감각을 바꾼다.",
     "온라인 예약은 대부분 매진이고 워크인도 받는다. 예약하면 도슨트 안내가 붙는다.",
     "11:00~20:00, 매주 월요일 휴무."
-   ]
+   ],
+   "slides": [
+    "img/Dck96s9vnL0/1.jpg"
+   ],
+   "video": true
   },
   {
    "id": "DfltqYElOgl",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DfltqYElOgl/",
-   "thumb": "img/DfltqYElOgl.jpg",
+   "thumb": "img/DfltqYElOgl/1.jpg",
    "title": "서울 피클볼 크루 모집: 강습 + 주말 정기 플레이",
    "account": "@leisuredy_official",
    "place": "레저디",
@@ -46,7 +50,18 @@
     "초보는 기초 강습부터, 경험자는 함께 플레이. 강사 강습과 주말 오전 정기 모임을 묶었다.",
     "운동보다 '새 사람과 자연스럽게 친해지는 커뮤니티'를 앞세운다. 혼자 신청해도 된다.",
     "참여는 댓글에 '피클볼'을 남기는 방식. 댓글 69개."
-   ]
+   ],
+   "slides": [
+    "img/DfltqYElOgl/1.jpg",
+    "img/DfltqYElOgl/2.jpg",
+    "img/DfltqYElOgl/3.jpg",
+    "img/DfltqYElOgl/4.jpg",
+    "img/DfltqYElOgl/5.jpg",
+    "img/DfltqYElOgl/6.jpg",
+    "img/DfltqYElOgl/7.jpg",
+    "img/DfltqYElOgl/8.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DgQ6EvLkyVb",
@@ -66,13 +81,20 @@
     "리커버리 커먼즈의 카드뉴스 '리커버리 아티클 RHYTHM' 시리즈. 사람들이 사우나에 얼마를 쓰는지를 다룬다.",
     "사우나를 '몸 지지는 취미'로 보는 소비가 커지고 있다는 문제의식.",
     "본문은 슬라이드 이미지라 이 카드에는 캡션만 정리했다. 세부 수치는 원문 슬라이드에서 확인."
-   ]
+   ],
+   "slides": [
+    "img/DgQ6EvLkyVb/2.jpg",
+    "img/DgQ6EvLkyVb/3.jpg",
+    "img/DgQ6EvLkyVb/4.jpg"
+   ],
+   "video": false,
+   "thumb": "img/DgQ6EvLkyVb/2.jpg"
   },
   {
    "id": "DgQmHDegVzj",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DgQmHDegVzj/",
-   "thumb": "img/DgQmHDegVzj.jpg",
+   "thumb": "img/DgQmHDegVzj/1.jpg",
    "title": "요즘 2030이 술값 줄이고 돈 더 쓰는 5가지",
    "account": "@knowledgeins_kr",
    "added": "2026-11-28",
@@ -93,13 +115,23 @@
     "사우나는 석 달 연속 30%대 증가.",
     "노래방·오락실 결제의 57%는 여전히 20대. 2차 대신 컨디션을 챙기는 쪽으로 옮겨갔다는 해석.",
     "순위는 업종별 증가 폭 기준이고 카드사마다 집계 기간이 다르다는 단서가 붙어 있다."
-   ]
+   ],
+   "slides": [
+    "img/DgQmHDegVzj/1.jpg",
+    "img/DgQmHDegVzj/2.jpg",
+    "img/DgQmHDegVzj/3.jpg",
+    "img/DgQmHDegVzj/4.jpg",
+    "img/DgQmHDegVzj/5.jpg",
+    "img/DgQmHDegVzj/6.jpg",
+    "img/DgQmHDegVzj/7.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DgMoPpBD6NA",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DgMoPpBD6NA/",
-   "thumb": "img/DgMoPpBD6NA.jpg",
+   "thumb": "img/DgMoPpBD6NA/1.jpg",
    "title": "뚝섬에 핀란드식 야외 사우나, 2026 한강 나이트 사우나",
    "account": "@seoultravel",
    "place": "뚝섬한강공원 청담대교 하부",
@@ -119,7 +151,11 @@
     "같은 장소에서 12월 24~27일 크리스마스마켓도 연다.",
     "신청·접수는 추후 오픈. 안내 페이지 winta.co.kr/program-special",
     "게시물 이미지는 AI로 만든 예시 이미지로 표기돼 있다."
-   ]
+   ],
+   "slides": [
+    "img/DgMoPpBD6NA/1.jpg"
+   ],
+   "video": false
   },
   {
    "id": "Dfe1sPDzYZo",
@@ -141,13 +177,15 @@
     "11월 8일 홍대 극동아시아타이거즈 단독 콘서트 '어흥' 현장 영상. 자막은 '2차 펜타로빅 하는 단독 콘서트 실존'.",
     "'펜타로빅'은 펜타포트와 에어로빅을 합친 말로 보인다. 관객이 다 같이 몸을 움직이는 장면으로 추정. 정확한 뜻은 원문 영상에서 확인.",
     "공연을 보기만 하지 않고 관객이 함께 움직이는 참여형 장면이 숏폼으로 퍼진다."
-   ]
+   ],
+   "slides": [],
+   "video": true
   },
   {
    "id": "DfwRR-NoA8-",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DfwRR-NoA8-/",
-   "thumb": "img/DfwRR-NoA8-.jpg",
+   "thumb": "img/DfwRR-NoA8-/1.jpg",
    "title": "12월 서울에 1,100만 명, 2026 서울윈터페스티벌",
    "account": "@_seoulhotplace",
    "place": "광화문 · 청계천 · DDP · 서울광장",
@@ -168,13 +206,24 @@
     "청계천 서울빛초롱축제는 1월 31일까지. DDP 서울라이트 12월 17일, 서울콘 12월 29일부터.",
     "서울광장 스케이트장 12월 18일부터, 보신각 타종 12월 31일.",
     "같은 축제 안에서 뚝섬 '한강 나이트 사우나'도 새로 열린다(별도 카드)."
-   ]
+   ],
+   "slides": [
+    "img/DfwRR-NoA8-/1.jpg",
+    "img/DfwRR-NoA8-/2.jpg",
+    "img/DfwRR-NoA8-/3.jpg",
+    "img/DfwRR-NoA8-/4.jpg",
+    "img/DfwRR-NoA8-/5.jpg",
+    "img/DfwRR-NoA8-/6.jpg",
+    "img/DfwRR-NoA8-/7.jpg",
+    "img/DfwRR-NoA8-/8.jpg"
+   ],
+   "video": false
   },
   {
    "id": "De4kJEaznS-",
    "source": "instagram",
    "url": "https://www.instagram.com/reel/De4kJEaznS-/",
-   "thumb": "img/De4kJEaznS-.jpg",
+   "thumb": "img/De4kJEaznS-/1.jpg",
    "title": "도쿄 리빙샵 푸에브코, 성수에 생겼다",
    "account": "@__newara",
    "place": "푸에브코(puebco) · 성동구 성수이로 88 B1",
@@ -192,13 +241,17 @@
     "위치는 성수이로 88 지하. 성수 스파오 건물을 마주 보고 오른쪽 지하 주차장 쪽 입구.",
     "군용 원단·텐트 천 등을 재활용한 바스켓, 발 매트, 파우치 같은 생활용품.",
     "가격대가 부담 없고 흔치 않은 물건이 많아 선물용으로 소개된다. 도쿄에서 사 오던 브랜드를 성수에서 산다는 반응."
-   ]
+   ],
+   "slides": [
+    "img/De4kJEaznS-/1.jpg"
+   ],
+   "video": true
   },
   {
    "id": "Df9SKuegaWn",
    "source": "instagram",
    "url": "https://www.instagram.com/p/Df9SKuegaWn/",
-   "thumb": "img/Df9SKuegaWn.jpg",
+   "thumb": "img/Df9SKuegaWn/1.jpg",
    "title": "2030이 금요일 밤 술집 대신 가는 곳, 사우나·찜질방",
    "account": "@knowledgeins_kr",
    "added": "2026-11-28",
@@ -217,13 +270,26 @@
     "9월 서울·경기 2030의 사우나 이용금액은 1년 전보다 36% 증가. 7월부터 석 달 연속 30%대 증가.",
     "쑥뜸·효소찜질 이용건수는 지난해 1월보다 2.6배. 목욕가방·때수건을 사러 남대문시장을 찾는 2030도 늘었다.",
     "삼성카드 데이터랩은 이 흐름을 회복(recovery)과 경제(economics)를 합친 '리커버리노믹스'로 부른다. 쉬는 것까지 관리로 여기는 세대라는 해석."
-   ]
+   ],
+   "slides": [
+    "img/Df9SKuegaWn/1.jpg",
+    "img/Df9SKuegaWn/2.jpg",
+    "img/Df9SKuegaWn/3.jpg",
+    "img/Df9SKuegaWn/4.jpg",
+    "img/Df9SKuegaWn/5.jpg",
+    "img/Df9SKuegaWn/6.jpg",
+    "img/Df9SKuegaWn/7.jpg",
+    "img/Df9SKuegaWn/8.jpg",
+    "img/Df9SKuegaWn/9.jpg",
+    "img/Df9SKuegaWn/10.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DcjIcWTDPU6",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DcjIcWTDPU6/",
-   "thumb": "img/DcjIcWTDPU6.jpg",
+   "thumb": "img/DcjIcWTDPU6/1.jpg",
    "title": "사우나·콜드 플런지로 회복까지 챙기는 서울 웰니스 스팟 5",
    "account": "@jellymag.korea",
    "place": "강남 · 마포 · 압구정 · 서초 · 청담",
@@ -246,13 +312,17 @@
     "하이디하우스(HEIDI HAUS): 서초구 성촌4길 11. 우면산 속 스파.",
     "면역공방 청담(MYGB): 강남구 학동로55길 12-11 B1. 프라이빗 디톡스 공간.",
     "러닝 스테이션부터 하이엔드 웰니스 클럽, 산속 스파, 프라이빗 디톡스까지 형태가 제각각이다."
-   ]
+   ],
+   "slides": [
+    "img/DcjIcWTDPU6/1.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DHYci2oJJWc",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DHYci2oJJWc/",
-   "thumb": "img/DHYci2oJJWc.jpg",
+   "thumb": "img/DHYci2oJJWc/1.jpg",
    "title": "웰니스의 신세계, 사우나이트클럽 ARC (런던)",
    "account": "@jandbo",
    "place": "런던 카나리 워프(템스강변)",
@@ -274,13 +344,25 @@
     "재료는 붉은 테라코타, 진한 파란 채석장 타일, 여러 목재, 숨긴 LED 조명.",
     "영감원으로 로마 카라칼라 목욕장, 70년대 건축 그룹 아키줌, 디자이너 시로 쿠라마타를 든다.",
     "조용한 휴식처보다 사람이 섞이고 교류하는 '사회적 경험'으로 사우나를 설계한 사례."
-   ]
+   ],
+   "slides": [
+    "img/DHYci2oJJWc/1.jpg",
+    "img/DHYci2oJJWc/2.jpg",
+    "img/DHYci2oJJWc/3.jpg",
+    "img/DHYci2oJJWc/4.jpg",
+    "img/DHYci2oJJWc/5.jpg",
+    "img/DHYci2oJJWc/6.jpg",
+    "img/DHYci2oJJWc/7.jpg",
+    "img/DHYci2oJJWc/8.jpg",
+    "img/DHYci2oJJWc/9.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DaReEB-h2v9",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DaReEB-h2v9/",
-   "thumb": "img/DaReEB-h2v9.jpg",
+   "thumb": "img/DaReEB-h2v9/1.jpg",
    "title": "잠든 박물관에서 열린 룰루레몬 요가 클래스 'Space to feel'",
    "account": "@dayoff_mag (광고)",
    "place": "서소문성지 역사박물관",
@@ -301,13 +383,17 @@
     "요가에 소리·빛·향을 더한 몰입형 경험으로 내세운다.",
     "클래스는 네이버 사전 예약, 행사장은 현장 방문도 가능.",
     "운동 브랜드가 매장 밖 상징적인 공간을 빌려 체험형 팝업을 여는 방식. 게시물은 광고로 표기돼 있다."
-   ]
+   ],
+   "slides": [
+    "img/DaReEB-h2v9/1.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DYBz4LMk5do",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DYBz4LMk5do/",
-   "thumb": "img/DYBz4LMk5do.jpg",
+   "thumb": "img/DYBz4LMk5do/1.jpg",
    "title": "회복까지 파는 웰니스 복합 센터, 트렌드가 될까?",
    "account": "@healthypleasuremag",
    "added": "2026-11-28",
@@ -326,13 +412,24 @@
     "운동 전후의 시간을 하나의 루틴으로 설계한다. 운동하고, 회복하고, 먹고, 일상으로 돌아가는 과정 전체가 상품이다.",
     "첫 장은 층별로 헬스장·사우나·콜드 플런지·마사지룸·카페를 쌓은 단면 이미지.",
     "사례는 뒷장 슬라이드에 출처 태그로 들어 있다. 이 카드에는 캡션만 정리했다."
-   ]
+   ],
+   "slides": [
+    "img/DYBz4LMk5do/1.jpg",
+    "img/DYBz4LMk5do/2.jpg",
+    "img/DYBz4LMk5do/3.jpg",
+    "img/DYBz4LMk5do/4.jpg",
+    "img/DYBz4LMk5do/5.jpg",
+    "img/DYBz4LMk5do/6.jpg",
+    "img/DYBz4LMk5do/7.jpg",
+    "img/DYBz4LMk5do/8.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DaFP8vEhb2m",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DaFP8vEhb2m/",
-   "thumb": "img/DaFP8vEhb2m.jpg",
+   "thumb": "img/DaFP8vEhb2m/1.jpg",
    "title": "성수 한복판 매트리스에 누워 쉬는 공간, ceiling service",
    "account": "@dayoff_mag",
    "place": "layer 41 · 성동구 성수동2가 277-4",
@@ -352,7 +449,11 @@
     "소리·공간·감각으로 속도를 늦추는 서울 기반 시리즈. 이번이 10번째 에디션.",
     "2026년 6월 27~28일 이틀간 layer 41(성수동2가 277-4)에서 진행. 예약과 프로그램은 @ceilingservice 계정 안내.",
     "댓글 331개. 성수 팝업 형식으로 반응이 컸다."
-   ]
+   ],
+   "slides": [
+    "img/DaFP8vEhb2m/1.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DfZn8aIH0KT",
@@ -380,13 +481,28 @@
     "Z세대 42%가 '운동이 나의 사교 수단'이라고 답했다.",
     "뜨는 키워드: GLP-1, 회복, 바이오해킹, 자가진단.",
     "시장 규모는 GWI 집계(2025년 7.5조 달러)와 기준이 달라 숫자가 다르다."
-   ]
+   ],
+   "slides": [
+    "img/DfZn8aIH0KT/2.jpg",
+    "img/DfZn8aIH0KT/3.jpg",
+    "img/DfZn8aIH0KT/4.jpg",
+    "img/DfZn8aIH0KT/5.jpg",
+    "img/DfZn8aIH0KT/6.jpg",
+    "img/DfZn8aIH0KT/7.jpg",
+    "img/DfZn8aIH0KT/8.jpg",
+    "img/DfZn8aIH0KT/9.jpg",
+    "img/DfZn8aIH0KT/10.jpg",
+    "img/DfZn8aIH0KT/11.jpg",
+    "img/DfZn8aIH0KT/12.jpg"
+   ],
+   "video": false,
+   "thumb": "img/DfZn8aIH0KT/2.jpg"
   },
   {
    "id": "DZZepwzk8Sq",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DZZepwzk8Sq/",
-   "thumb": "img/DZZepwzk8Sq.jpg",
+   "thumb": "img/DZZepwzk8Sq/1.jpg",
    "title": "강남 한복판 웰니스 복합공간, 웰니스하우스 서울",
    "account": "@greenfingers_pick (광고)",
    "place": "강남 · 웰니스하우스 서울(WHS)",
@@ -407,13 +523,25 @@
     "건물 안내판 기준으로 WHS 스토어, 클리닉, 웰니스 센터 등이 층별로 들어서 있다. 외관 문구는 'For Holistic Wellness Beauty.'",
     "6월 14~21일 WHS Week에 스토어에서 미니 팝업. Pith, XY, 입점 브랜드 보라페 등이 참여.",
     "게시물은 광고로 표기돼 있다. 해시태그에 강남피부과가 붙어 뷰티·의료와 묶인 모델로 보인다."
-   ]
+   ],
+   "slides": [
+    "img/DZZepwzk8Sq/1.jpg",
+    "img/DZZepwzk8Sq/2.jpg",
+    "img/DZZepwzk8Sq/3.jpg",
+    "img/DZZepwzk8Sq/4.jpg",
+    "img/DZZepwzk8Sq/5.jpg",
+    "img/DZZepwzk8Sq/6.jpg",
+    "img/DZZepwzk8Sq/7.jpg",
+    "img/DZZepwzk8Sq/8.jpg",
+    "img/DZZepwzk8Sq/9.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DYw-l01PXgv",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DYw-l01PXgv/",
-   "thumb": "img/DYw-l01PXgv.jpg",
+   "thumb": "img/DYw-l01PXgv/1.jpg",
    "title": "인천공항도 도입했다는 신경계 리셋 공간, 마인드룸",
    "account": "@mindcarelab_official",
    "added": "2026-11-28",
@@ -432,13 +560,17 @@
     "영상 첫 장 문구는 '5분 만에 안정되는 자율신경계'.",
     "인천국제공항, NFL, 미국 공항 32곳, 병원·스파 등 전 세계 8만 8천여 곳에서 쓴다고 업체가 밝힌다.",
     "공간을 직접 운영하기보다 다른 시설에 방을 설계해 넣는 B2B 모델."
-   ]
+   ],
+   "slides": [
+    "img/DYw-l01PXgv/1.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DgJTRRuoNGA",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DgJTRRuoNGA/",
-   "thumb": "img/DgJTRRuoNGA.jpg",
+   "thumb": "img/DgJTRRuoNGA/1.jpg",
    "title": "요즘 사우나가 힙해진 이유, 아쿠아필드 아우프구스",
    "account": "@aquafield.official",
    "place": "아쿠아필드",
@@ -455,13 +587,22 @@
     "아우프구스는 아로마 향을 머금은 뜨거운 증기에 마스터가 수건을 휘둘러 열기를 퍼뜨리는 퍼포먼스.",
     "눈·코·피부로 즐기는 사우나, '사우나도 이제 힙하게'를 내세운다.",
     "대형 찜질·스파 운영사가 사우나에 공연 요소를 붙여 경험 상품으로 파는 사례."
-   ]
+   ],
+   "slides": [
+    "img/DgJTRRuoNGA/1.jpg",
+    "img/DgJTRRuoNGA/2.jpg",
+    "img/DgJTRRuoNGA/3.jpg",
+    "img/DgJTRRuoNGA/4.jpg",
+    "img/DgJTRRuoNGA/5.jpg",
+    "img/DgJTRRuoNGA/6.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DUUpckQicJs",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DUUpckQicJs/",
-   "thumb": "img/DUUpckQicJs.jpg",
+   "thumb": "img/DUUpckQicJs/1.jpg",
    "title": "K-뷰티 다음, K-웰니스 콘텐츠가 뜨는 이유",
    "account": "@15gram.official",
    "added": "2026-11-28",
@@ -479,13 +620,25 @@
     "K-뷰티의 다음 챕터를 K-웰니스로 본다. 외모보다 나를 돌보는 방식이 중요해졌다는 해석.",
     "크리에이터가 기억할 4가지: 덴탈케어, 이너뷰티, W케어, 슬리밍·바디케어.",
     "일상 웰니스 루틴을 숏폼 콘텐츠로 녹이라고 권한다."
-   ]
+   ],
+   "slides": [
+    "img/DUUpckQicJs/1.jpg",
+    "img/DUUpckQicJs/2.jpg",
+    "img/DUUpckQicJs/3.jpg",
+    "img/DUUpckQicJs/4.jpg",
+    "img/DUUpckQicJs/5.jpg",
+    "img/DUUpckQicJs/6.jpg",
+    "img/DUUpckQicJs/7.jpg",
+    "img/DUUpckQicJs/8.jpg",
+    "img/DUUpckQicJs/9.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DWBR_SWkyFi",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DWBR_SWkyFi/",
-   "thumb": "img/DWBR_SWkyFi.jpg",
+   "thumb": "img/DWBR_SWkyFi/1.jpg",
    "title": "요즘 일본 MZ가 온천 대신 가는 곳, 토토노우 사우나",
    "account": "@wave_ofyourlife",
    "place": "일본",
@@ -504,13 +657,22 @@
     "토토노우는 사우나 → 찬물 → 휴식을 반복하며 몸의 감각이 정돈되는 순간을 가리키는 말.",
     "술 대신 사우나 멤버십에 돈을 쓰고, 도심 속 프라이빗 사우나를 찾아다니는 현상.",
     "온천 대국 일본에서 사우나 웰니스가 새 흐름이 됐다는 내용. 사진 출처로 SAUNAS, ROOFTOP, SOLO SAUNA TUNE 등 일본 사우나 시설이 표기돼 있다."
-   ]
+   ],
+   "slides": [
+    "img/DWBR_SWkyFi/1.jpg",
+    "img/DWBR_SWkyFi/2.jpg",
+    "img/DWBR_SWkyFi/3.jpg",
+    "img/DWBR_SWkyFi/4.jpg",
+    "img/DWBR_SWkyFi/5.jpg",
+    "img/DWBR_SWkyFi/6.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DfjMNYpE93Q",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DfjMNYpE93Q/",
-   "thumb": "img/DfjMNYpE93Q.jpg",
+   "thumb": "img/DfjMNYpE93Q/1.jpg",
    "title": "도쿄에서 제일 핫한 사우나, SAUNAS 다카나와 방문기",
    "account": "@dailybeauty_wellness",
    "place": "도쿄 미나토구 다카나와 2-21-1 NEWoMan Takanawa North 5F",
@@ -531,13 +693,34 @@
     "부대시설로 아로마 랩, 식음 공간, 업무 공간, 낮잠 공간.",
     "운영 11:00~다음 날 02:00. 4시간 이용 평일 남성 ¥3,700(약 3.1만 원), 여성 ¥3,200(약 2.7만 원).",
     "에디터 후기: 프로그램을 다 해 보기에 4시간이 모자란다."
-   ]
+   ],
+   "slides": [
+    "img/DfjMNYpE93Q/1.jpg",
+    "img/DfjMNYpE93Q/2.jpg",
+    "img/DfjMNYpE93Q/3.jpg",
+    "img/DfjMNYpE93Q/4.jpg",
+    "img/DfjMNYpE93Q/5.jpg",
+    "img/DfjMNYpE93Q/6.jpg",
+    "img/DfjMNYpE93Q/7.jpg",
+    "img/DfjMNYpE93Q/8.jpg",
+    "img/DfjMNYpE93Q/9.jpg",
+    "img/DfjMNYpE93Q/10.jpg",
+    "img/DfjMNYpE93Q/11.jpg",
+    "img/DfjMNYpE93Q/12.jpg",
+    "img/DfjMNYpE93Q/13.jpg",
+    "img/DfjMNYpE93Q/14.jpg",
+    "img/DfjMNYpE93Q/15.jpg",
+    "img/DfjMNYpE93Q/16.jpg",
+    "img/DfjMNYpE93Q/17.jpg",
+    "img/DfjMNYpE93Q/18.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DSR5QMRksVi",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DSR5QMRksVi/",
-   "thumb": "img/DSR5QMRksVi.jpg",
+   "thumb": "img/DSR5QMRksVi/1.jpg",
    "title": "NYC Wellness Clubs to Visit in 2026",
    "account": "@glasstearsstudio",
    "place": "뉴욕",
@@ -553,13 +736,21 @@
     "뉴욕 전역에 웰니스 클럽과 사우나가 빠르게 늘고 있다는 소개 게시물.",
     "커뮤니티에 무게를 둔 곳과 과학적 근거를 내세운 리추얼에 집중한 곳, 두 갈래로 나눠 본다.",
     "추천 공간 목록은 뒷장 슬라이드에 있다. 이 카드에는 캡션만 정리했다."
-   ]
+   ],
+   "slides": [
+    "img/DSR5QMRksVi/1.jpg",
+    "img/DSR5QMRksVi/2.jpg",
+    "img/DSR5QMRksVi/3.jpg",
+    "img/DSR5QMRksVi/4.jpg",
+    "img/DSR5QMRksVi/5.jpg"
+   ],
+   "video": false
   },
   {
    "id": "Dft-PfrIFaq",
    "source": "instagram",
    "url": "https://www.instagram.com/p/Dft-PfrIFaq/",
-   "thumb": "img/Dft-PfrIFaq.jpg",
+   "thumb": "img/Dft-PfrIFaq/1.jpg",
    "title": "대기업들은 왜 웰니스에 돈을 쓸까? 삼성·신세계·LG·현대",
    "account": "@faceit.club",
    "added": "2026-11-28",
@@ -579,13 +770,24 @@
     "LG생활건강: 'Science-Driven Beauty & Wellness Company'를 내걸고 뷰티테크·AI·헬스케어 스타트업 투자와 사업화.",
     "현대차: 착용로봇으로 사람이 덜 지치고 덜 다치게 하는 쪽으로 접근.",
     "웰니스가 영양제·운동을 넘어 데이터, 공간, 소비, AI, 로봇으로 이어지는 산업이 됐다는 결론."
-   ]
+   ],
+   "slides": [
+    "img/Dft-PfrIFaq/1.jpg",
+    "img/Dft-PfrIFaq/2.jpg",
+    "img/Dft-PfrIFaq/3.jpg",
+    "img/Dft-PfrIFaq/4.jpg",
+    "img/Dft-PfrIFaq/5.jpg",
+    "img/Dft-PfrIFaq/6.jpg",
+    "img/Dft-PfrIFaq/7.jpg",
+    "img/Dft-PfrIFaq/8.jpg"
+   ],
+   "video": false
   },
   {
    "id": "Da-Bom1ke9e",
    "source": "instagram",
    "url": "https://www.instagram.com/p/Da-Bom1ke9e/",
-   "thumb": "img/Da-Bom1ke9e.jpg",
+   "thumb": "img/Da-Bom1ke9e/1.jpg",
    "title": "MZ세대의 사우나 열풍? 리커버리노믹스의 확산",
    "account": "@pr_erz",
    "date": "2026-07",
@@ -602,13 +804,23 @@
     "전 세계 사우나 열풍과 MZ세대에게 사우나가 갖는 의미, 마케팅 인사이트를 다룬다.",
     "첫 장 키워드는 '리커버리노믹스'. 사우나가 목욕을 넘어 웰니스 문화 콘텐츠로 자리 잡았다는 관점.",
     "첫 장에 '목욕하러 부산까지?!', '사우나로 힐링하러 왔어요' 같은 문구가 보인다. 세부 내용은 뒷장 슬라이드에 있어 캡션과 첫 장만 정리했다."
-   ]
+   ],
+   "slides": [
+    "img/Da-Bom1ke9e/1.jpg",
+    "img/Da-Bom1ke9e/2.jpg",
+    "img/Da-Bom1ke9e/3.jpg",
+    "img/Da-Bom1ke9e/4.jpg",
+    "img/Da-Bom1ke9e/5.jpg",
+    "img/Da-Bom1ke9e/6.jpg",
+    "img/Da-Bom1ke9e/7.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DetP00rk8yW",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DetP00rk8yW/",
-   "thumb": "img/DetP00rk8yW.jpg",
+   "thumb": "img/DetP00rk8yW/1.jpg",
    "title": "백화점 안의 도심 리조트, 리조트피플 클럽",
    "account": "@dailybeauty_wellness (광고)",
    "place": "현대백화점 목동 · 롯데백화점 동래·대전·일산",
@@ -629,13 +841,25 @@
     "웰니스 케어: 3D 체형 측정 후 물리치료사 출신 코치가 1:1 근막 케어.",
     "지점마다 콘셉트가 다르다. 목동은 호텔 로비식, 일산은 발리의 낮과 밤, 동래는 프랑스 대저택 '샤또'.",
     "매달 스페셜 클래스와 운동 전후 리프레시먼트. 게시물은 광고로 표기돼 있다."
-   ]
+   ],
+   "slides": [
+    "img/DetP00rk8yW/1.jpg",
+    "img/DetP00rk8yW/2.jpg",
+    "img/DetP00rk8yW/3.jpg",
+    "img/DetP00rk8yW/4.jpg",
+    "img/DetP00rk8yW/5.jpg",
+    "img/DetP00rk8yW/6.jpg",
+    "img/DetP00rk8yW/8.jpg",
+    "img/DetP00rk8yW/9.jpg",
+    "img/DetP00rk8yW/10.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DTZnYXsgWs0",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DTZnYXsgWs0/",
-   "thumb": "img/DTZnYXsgWs0.jpg",
+   "thumb": "img/DTZnYXsgWs0/1.jpg",
    "title": "알로(ALO) 서울 도산 플래그십 안의 히노끼 사우나",
    "account": "@woodatworks",
    "place": "알로 서울 도산 플래그십 · 도산공원",
@@ -654,13 +878,25 @@
     "시공사는 이 공간을 도산공원의 하이엔드 웰니스 클럽이라고 소개한다.",
     "자재는 A등급 무절 히노끼(마사메). 발주처 국보디자인, 시공·자재 우드앳웍스.",
     "의류 브랜드가 매장 안에 사우나를 넣어 웰니스 공간으로 확장한 사례."
-   ]
+   ],
+   "slides": [
+    "img/DTZnYXsgWs0/1.jpg",
+    "img/DTZnYXsgWs0/2.jpg",
+    "img/DTZnYXsgWs0/3.jpg",
+    "img/DTZnYXsgWs0/4.jpg",
+    "img/DTZnYXsgWs0/5.jpg",
+    "img/DTZnYXsgWs0/6.jpg",
+    "img/DTZnYXsgWs0/7.jpg",
+    "img/DTZnYXsgWs0/8.jpg",
+    "img/DTZnYXsgWs0/9.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DVft1-IE4ZJ",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DVft1-IE4ZJ/",
-   "thumb": "img/DVft1-IE4ZJ.jpg",
+   "thumb": "img/DVft1-IE4ZJ/1.jpg",
    "title": "요즘 MZ 힐링 방법: 사우나 & 쑥뜸방",
    "account": "@faceit.club",
    "added": "2026-11-28",
@@ -677,13 +913,21 @@
     "땀 빼기에 더해 스마트폰을 내려놓는 디지털 디톡스, 전통 방식을 내 취향으로 다시 해석하는 '뉴트로 힐링'이 키워드.",
     "쑥뜸 검색량 139% 증가(출처·기간은 캡션에 없음).",
     "찜질방이 오션뷰, 한옥 스타일 등 이색 놀이터로 바뀌는 중이라는 관찰."
-   ]
+   ],
+   "slides": [
+    "img/DVft1-IE4ZJ/1.jpg",
+    "img/DVft1-IE4ZJ/2.jpg",
+    "img/DVft1-IE4ZJ/3.jpg",
+    "img/DVft1-IE4ZJ/4.jpg",
+    "img/DVft1-IE4ZJ/5.jpg"
+   ],
+   "video": false
   },
   {
    "id": "Dei4vboGvCD",
    "source": "instagram",
    "url": "https://www.instagram.com/p/Dei4vboGvCD/",
-   "thumb": "img/Dei4vboGvCD.jpg",
+   "thumb": "img/Dei4vboGvCD/1.jpg",
    "title": "한화손보 '웰니스 크루즈 한남' 팝업, 층별 프로그램",
    "account": "@hanwhains_official",
    "place": "한화손보 한남사옥",
@@ -706,13 +950,23 @@
     "3층 GYM: 패시브 스트레칭, 야채짐. 3층 BAR&CAFE: 쿠킹클래스와 식음 브랜드 협업.",
     "4층 ARCADE: 웰니스 기기 체험존. 5층 SAUNA: 테라건 마사지, 커뮤니티 세션.",
     "사전예약 프로그램은 선착순. 금융사가 웰니스를 브랜드 경험으로 쓰는 사례."
-   ]
+   ],
+   "slides": [
+    "img/Dei4vboGvCD/1.jpg",
+    "img/Dei4vboGvCD/2.jpg",
+    "img/Dei4vboGvCD/3.jpg",
+    "img/Dei4vboGvCD/4.jpg",
+    "img/Dei4vboGvCD/5.jpg",
+    "img/Dei4vboGvCD/6.jpg",
+    "img/Dei4vboGvCD/7.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DZZxqqmGqkv",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DZZxqqmGqkv/",
-   "thumb": "img/DZZxqqmGqkv.jpg",
+   "thumb": "img/DZZxqqmGqkv/1.jpg",
    "title": "런포트 마포 콘트라스트 사우나 구성",
    "account": "@runport.official",
    "place": "런포트 · 마포구 토정로 282",
@@ -733,13 +987,32 @@
     "ICE BATH: 입문용부터 가장 빠른 회복을 위한 초저온까지 단계별.",
     "샤워 부스, 사우나와 아이스배스 사이 외기욕 공간과 테라스.",
     "슬로건 'Check-in. Run the Sequence'. 달리고 나서 순서대로 회복하는 동선을 상품으로 판다."
-   ]
+   ],
+   "slides": [
+    "img/DZZxqqmGqkv/1.jpg",
+    "img/DZZxqqmGqkv/2.jpg",
+    "img/DZZxqqmGqkv/3.jpg",
+    "img/DZZxqqmGqkv/4.jpg",
+    "img/DZZxqqmGqkv/5.jpg",
+    "img/DZZxqqmGqkv/6.jpg",
+    "img/DZZxqqmGqkv/7.jpg",
+    "img/DZZxqqmGqkv/8.jpg",
+    "img/DZZxqqmGqkv/9.jpg",
+    "img/DZZxqqmGqkv/10.jpg",
+    "img/DZZxqqmGqkv/11.jpg",
+    "img/DZZxqqmGqkv/12.jpg",
+    "img/DZZxqqmGqkv/13.jpg",
+    "img/DZZxqqmGqkv/14.jpg",
+    "img/DZZxqqmGqkv/15.jpg",
+    "img/DZZxqqmGqkv/16.jpg"
+   ],
+   "video": false
   },
   {
    "id": "DgRNKUvHxPr",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DgRNKUvHxPr/",
-   "thumb": "img/DgRNKUvHxPr.jpg",
+   "thumb": "img/DgRNKUvHxPr/1.jpg",
    "title": "대웰니스시대, 달라진 브랜드 협업의 형태",
    "account": "@boscoeyo (광고)",
    "place": "싱가포르 · 판 퍼시픽 오차드 호텔",
@@ -760,7 +1033,25 @@
     "AYWA 커뮤니티가 HDEX 운동복을 입고 호텔 안에서 요가, 하이록스, 운동 후 사우나까지 3박 4일을 같이 보냈다.",
     "그 과정을 다음 여행자를 위한 콘텐츠로 만들었다. 의류·커뮤니티·공간·미디어가 한 프로그램으로 묶인 협업 구조.",
     "게시물은 광고로 표기돼 있다."
-   ]
+   ],
+   "slides": [
+    "img/DgRNKUvHxPr/1.jpg",
+    "img/DgRNKUvHxPr/2.jpg",
+    "img/DgRNKUvHxPr/3.jpg",
+    "img/DgRNKUvHxPr/4.jpg",
+    "img/DgRNKUvHxPr/5.jpg",
+    "img/DgRNKUvHxPr/6.jpg",
+    "img/DgRNKUvHxPr/7.jpg",
+    "img/DgRNKUvHxPr/8.jpg",
+    "img/DgRNKUvHxPr/9.jpg",
+    "img/DgRNKUvHxPr/10.jpg",
+    "img/DgRNKUvHxPr/11.jpg",
+    "img/DgRNKUvHxPr/12.jpg",
+    "img/DgRNKUvHxPr/13.jpg",
+    "img/DgRNKUvHxPr/14.jpg",
+    "img/DgRNKUvHxPr/15.jpg"
+   ],
+   "video": false
   },
   {
    "id": "Df6x8i_TYAB",
@@ -780,13 +1071,15 @@
     "배우 이혜영의 유튜브 채널 '혜영이는 못말려' 클립. 남대문시장에서 꼭 사야 하는 사우나 아이템을 소개한다(광고 아님 표기).",
     "영상 첫 화면 문구는 '채정안이 고른 남대문시장 사우나템'.",
     "댓글 283개. 연예인 채널까지 남대문 사우나템을 다룰 만큼 흐름이 커졌다."
-   ]
+   ],
+   "slides": [],
+   "video": true
   },
   {
    "id": "Df1FGzYhe0a",
    "source": "instagram",
    "url": "https://www.instagram.com/reel/Df1FGzYhe0a/",
-   "thumb": "img/Df1FGzYhe0a.jpg",
+   "thumb": "img/Df1FGzYhe0a/1.jpg",
    "title": "남대문 사우나템 단골집 다섯 곳",
    "account": "@taczo_lalla",
    "place": "남대문시장",
@@ -800,9 +1093,12 @@
    ],
    "summary": [
     "남대문 사우나 용품은 딱 다섯 곳만 가면 해결된다는 쇼핑 가이드 릴스.",
-    "정신없는 도깨비시장에서 헤매지 않고 인기템만 사는 법을 내세운다.",
-    "댓글에 '사우나'를 남기면 위치·가게 번호·판매 물건 정리본을 DM으로 보내는 방식. 댓글 2,528개."
-   ]
+    "정신없는 도깨비시장에서 헤매지 않고 인기템만 사는 법을 내세운다."
+   ],
+   "slides": [
+    "img/Df1FGzYhe0a/1.jpg"
+   ],
+   "video": true
   },
   {
    "id": "DgOcx1IhJzB",
@@ -822,13 +1118,15 @@
     "가수 손담비가 자기 사우나 가방 속 아이템을 공개하는 릴스.",
     "소개한 건강기능식품(바이오젠트라 플로나핏) 공동구매를 11월 26일~12월 2일 함께 진행한다.",
     "사우나 소지품이 연예인 콘텐츠와 커머스 소재가 될 만큼 생활 아이템이 됐다는 사례. 댓글 125개."
-   ]
+   ],
+   "slides": [],
+   "video": true
   },
   {
    "id": "Df1nCjhB44w",
    "source": "instagram",
    "url": "https://www.instagram.com/reel/Df1nCjhB44w/",
-   "thumb": "img/Df1nCjhB44w.jpg",
+   "thumb": "img/Df1nCjhB44w/1.jpg",
    "title": "남대문시장 사우나템 쇼핑 코스 3곳",
    "account": "@ramsook.log",
    "place": "남대문시장 · 회현지하상가",
@@ -847,13 +1145,17 @@
     "거성(C동 1층 100호): 가게에서 직접 만드는 디자인 사우나 모자.",
     "번외로 회현지하상가 빈티지 시계 가게 '신신'까지 한 동선으로 묶었다.",
     "귀여운 목욕바구니를 꾸미는 게 놀이가 됐다는 흐름."
-   ]
+   ],
+   "slides": [
+    "img/Df1nCjhB44w/1.jpg"
+   ],
+   "video": true
   },
   {
    "id": "DeMh2Ojzxby",
    "source": "instagram",
    "url": "https://www.instagram.com/reel/DeMh2Ojzxby/",
-   "thumb": "img/DeMh2Ojzxby.jpg",
+   "thumb": "img/DeMh2Ojzxby/1.jpg",
    "title": "남대문 사우나템 가게 9곳 총정리",
    "account": "@junday.on",
    "place": "남대문시장",
@@ -871,9 +1173,12 @@
    "summary": [
     "남대문 사우나 용품 가게 9곳을 직접 돌고 정리한 릴스(10월 방문 기준 가격).",
     "코끼리 타올, 문어 괄사, 때비누는 거의 모든 가게에 있다. 가게마다 그곳에만 있는 물건 위주로 골랐다.",
-    "사우나 모자 종류가 가장 많은 곳, 캐릭터 핸드타올, 도브 비누 낱개, 진실이네 빛소금 등.",
-    "댓글에 '사우나'를 남기면 위치·호수·가격 PDF를 DM으로 보낸다. 댓글 4,230개로 이번 묶음 중 반응이 가장 크다."
-   ]
+    "사우나 모자 종류가 가장 많은 곳, 캐릭터 핸드타올, 도브 비누 낱개, 진실이네 빛소금 등."
+   ],
+   "slides": [
+    "img/DeMh2Ojzxby/1.jpg"
+   ],
+   "video": true
   },
   {
    "id": "DgUJEdDEqgf",
@@ -896,7 +1201,13 @@
     "대표 사례로 아이돌 트레이닝 코치 한지은이 연 '니드 스튜디오'를 든다.",
     "운동 공간에 건식·습식 사우나와 콜드 플런지를 함께 갖췄다.",
     "제니·수지·나연·지젤 등 셀럽 방문 사진이 슬라이드에 이어진다. 셀럽 인증이 공간 홍보가 되는 구조."
-   ]
+   ],
+   "slides": [
+    "img/DgUJEdDEqgf/6.jpg",
+    "img/DgUJEdDEqgf/7.jpg"
+   ],
+   "video": false,
+   "thumb": "img/DgUJEdDEqgf/6.jpg"
   },
   {
    "id": "DgT-uC4ylA3",
@@ -923,13 +1234,15 @@
     "크리스마스 트리 사이 야외 온수풀에서 수영하는 장면이 핵심 이미지.",
     "메인 스폰서는 안토 리조트와 휴롬. 리조트는 공간, 가전 브랜드는 마시는 경험을 맡는 협업 구조.",
     "'달리는 시간만큼 쉬는 시간도 넉넉한' 주말 프로그램으로 판다."
-   ]
+   ],
+   "slides": [],
+   "video": true
   },
   {
    "id": "DgGMJwOtGom",
    "source": "instagram",
    "url": "https://www.instagram.com/reel/DgGMJwOtGom/",
-   "thumb": "img/DgGMJwOtGom.jpg",
+   "thumb": "img/DgGMJwOtGom/1.jpg",
    "title": "아우프구스 마스터 양성 과정, Flow Aufguss Academy 2027",
    "account": "@bogdan.wh",
    "place": "해외 · flowaufgussacademy.com",
@@ -946,7 +1259,11 @@
     "영상 속 사우나는 계단식 좌석, 큰 통창, 붉은·보라 LED 조명, 음악 장비를 갖춘 대형 실내. 마스터가 수건으로 열기를 퍼뜨린다.",
     "해외에서는 아우프구스가 교육 과정과 자격을 갖춘 직업으로 자리 잡았다.",
     "과정 내용과 비용은 캡션에 없고 웹사이트에서 확인해야 한다."
-   ]
+   ],
+   "slides": [
+    "img/DgGMJwOtGom/1.jpg"
+   ],
+   "video": true
   },
   {
    "id": "DgOQQxvilod",
@@ -970,13 +1287,15 @@
     "운영사 35%가 개장에 500만 달러 이상 투자. 가장 과소평가한 비용으로 인력과 교육을 꼽는다.",
     "결론: 교육받지 않은 팀이 운영하는 500만 달러 사우나는 비싼 뜨거운 방일 뿐. 한 번 온 손님을 단골로 만드는 건 사람이다.",
     "수치 출처는 캡션에 없다. 웰니스 7.5조 달러는 GWI 2026 발표와 같다. 나머지 스파·온천·배스하우스 수치는 원출처 확인이 필요하다."
-   ]
+   ],
+   "slides": [],
+   "video": true
   },
   {
    "id": "DfZskYEhJP2",
    "source": "instagram",
    "url": "https://www.instagram.com/reel/DfZskYEhJP2/",
-   "thumb": "img/DfZskYEhJP2.jpg",
+   "thumb": "img/DfZskYEhJP2/1.jpg",
    "title": "9년 걸려 만든 콘셉트 사우나, SAUNA MOTHER (일본)",
    "account": "@ar4_skelter",
    "place": "일본 · SAUNA MOTHER",
@@ -995,13 +1314,17 @@
     "휴식용 침대는 고급 외제차 한 대 값을 들인 제품이라고 한다. 칠러로 온도를 잡는 냉수탕까지 갖춘 고사양 개인실.",
     "엔터테인먼트 업계 출신이 만든 공간이라는 점을 내세운다. 효율보다 연출에 공을 들인 사례.",
     "작성자는 연말 회식 전 동료들과 오는 곳으로 추천한다. 위치와 가격은 캡션에 없다."
-   ]
+   ],
+   "slides": [
+    "img/DfZskYEhJP2/1.jpg"
+   ],
+   "video": true
   },
   {
    "id": "DgcLv_Kkvh5",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DgcLv_Kkvh5/",
-   "thumb": "img/DgcLv_Kkvh5.jpg",
+   "thumb": "img/DgcLv_Kkvh5/1.jpg",
    "title": "2027년 더 주목받을 웰니스 트렌드 6",
    "account": "@medical_newsroom",
    "added": "2026-12-04",
@@ -1021,7 +1344,17 @@
     "③ 아날로그 웰니스: 디지털 피로에서 벗어나기.",
     "④ 커뮤니티 운동: 함께 운동하며 관계를 만든다. ⑤ 뉴로 웰니스: 긴장·스트레스 관리. ⑥ 웰니스 여행.",
     "출처로 'The Future of Wellness: 2026 Trends'를 들고, 2026년 동향을 바탕으로 2027년 트렌드를 재구성했다고 밝힌다."
-   ]
+   ],
+   "slides": [
+    "img/DgcLv_Kkvh5/1.jpg",
+    "img/DgcLv_Kkvh5/2.jpg",
+    "img/DgcLv_Kkvh5/3.jpg",
+    "img/DgcLv_Kkvh5/4.jpg",
+    "img/DgcLv_Kkvh5/5.jpg",
+    "img/DgcLv_Kkvh5/6.jpg",
+    "img/DgcLv_Kkvh5/7.jpg"
+   ],
+   "video": false
   },
   {
    "id": "ceilingservice",
@@ -1098,13 +1431,23 @@
     "자택 지하에 첨단 기기 30여 대를 둔 웰니스 랩을 짓고 서비스를 먼저 시험 중.",
     "2028년 첫 호텔 'The Paris'를 시작으로 2030년까지 12개 지점이 목표.",
     "건물을 소유하지 않고 운영만 맡는 구조라 세빛섬 운영권 모델과 비교해 볼 만하다."
-   ]
+   ],
+   "slides": [
+    "img/DgrZ9adI7Yb/2.jpg",
+    "img/DgrZ9adI7Yb/4.jpg",
+    "img/DgrZ9adI7Yb/6.jpg",
+    "img/DgrZ9adI7Yb/8.jpg",
+    "img/DgrZ9adI7Yb/9.jpg",
+    "img/DgrZ9adI7Yb/10.jpg"
+   ],
+   "video": false,
+   "thumb": "img/DgrZ9adI7Yb/2.jpg"
   },
   {
    "id": "DZ6n1aHj0lN",
    "source": "instagram",
    "url": "https://www.instagram.com/p/DZ6n1aHj0lN/",
-   "thumb": "img/DZ6n1aHj0lN.jpg",
+   "thumb": "img/DZ6n1aHj0lN/1.jpg",
    "title": "웰니스는 죽었다: 상업화된 웰니스가 놓친 것",
    "account": "@iseol.ch (Welliv Club)",
    "added": "2026-12-11",
@@ -1121,6 +1464,52 @@
     "웰니스는 원래 보여주기용 라이프스타일보다 더 건강하게 살기 위한 선택에 가까웠다는 주장.",
     "결론: 지금 필요한 건 새 웰니스 상품보다 웰니스를 다시 정의하는 일. 댓글 74개.",
     "보드의 다른 카드와 반대 방향의 시선. 고급 이미지만 앞세운 공간에 대한 피로감이 있다는 신호로 볼 수 있다."
+   ],
+   "slides": [
+    "img/DZ6n1aHj0lN/1.jpg",
+    "img/DZ6n1aHj0lN/2.jpg",
+    "img/DZ6n1aHj0lN/3.jpg",
+    "img/DZ6n1aHj0lN/4.jpg",
+    "img/DZ6n1aHj0lN/5.jpg",
+    "img/DZ6n1aHj0lN/6.jpg",
+    "img/DZ6n1aHj0lN/7.jpg",
+    "img/DZ6n1aHj0lN/8.jpg",
+    "img/DZ6n1aHj0lN/9.jpg"
+   ],
+   "video": false
+  },
+  {
+   "id": "DXK4qWpk9sW",
+   "source": "instagram",
+   "url": "https://www.instagram.com/p/DXK4qWpk9sW/",
+   "thumb": "img/DXK4qWpk9sW/1.jpg",
+   "slides": [
+    "img/DXK4qWpk9sW/1.jpg",
+    "img/DXK4qWpk9sW/2.jpg",
+    "img/DXK4qWpk9sW/3.jpg",
+    "img/DXK4qWpk9sW/4.jpg",
+    "img/DXK4qWpk9sW/5.jpg",
+    "img/DXK4qWpk9sW/6.jpg",
+    "img/DXK4qWpk9sW/7.jpg"
+   ],
+   "video": false,
+   "title": "웰니스가 뜨는 진짜 이유, 그래서 웰니스가 뭔데?",
+   "account": "@vanaro_wellness",
+   "added": "2026-12-11",
+   "cat": "트렌드 리포트",
+   "tags": [
+    "웰니스 정의",
+    "불안의 시대",
+    "나만의 리듬",
+    "바나로"
+   ],
+   "summary": [
+    "웰니스 웹매거진 바나로의 입문 카드뉴스. 숙제처럼 하는 '갓생' 웰니스에 지친 사람을 겨냥한다.",
+    "웰니스가 뜨는 이유를 '불안의 시대'로 설명한다. 불안을 없애기보다 그 안에서 자기만의 평온을 설계하려는 마음.",
+    "웰니스 = Well(마음) + Fit(몸) + Happy(행복). 아프지 않은 상태라는 결과보다 매일의 선택이라는 과정.",
+    "남의 정답 루틴을 복사하지 말고 자기 리듬을 찾으라는 메시지. 새벽 5시 기상이 누구에겐 독이 될 수 있다는 예.",
+    "실천법 셋: 거울 속 나에게 미소 짓기, 내 취향 찾기, 작은 성취 축하하기.",
+    "'웰니스는 죽었다' 카드와 같은 흐름. 보여주기식 웰니스에 대한 피로."
    ]
   }
  ]

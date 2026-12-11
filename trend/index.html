@@ -68,6 +68,11 @@ main{padding:18px var(--pad) 80px}
 .nav{display:flex;justify-content:space-between;gap:8px;margin-top:auto;border-top:1px solid var(--ln);padding-top:14px}
 .nav button{font-size:14px;font-weight:600;color:#333;padding:8px 0}
 .nav button:disabled{color:var(--g2);cursor:default}
+.sb{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.85);color:#000;font-size:26px;line-height:38px;text-align:center}
+.sp{left:12px}.sn{right:12px}
+.sc{position:absolute;top:12px;right:12px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;font-weight:700;padding:4px 9px;border-radius:99px}
+.vid{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);background:#fff;color:#000;text-decoration:none;font-weight:700;font-size:14px;padding:10px 16px;border-radius:99px}
+.nomedia{color:#888;font-size:14px}
 .shots{display:flex;gap:6px;overflow-x:auto}
 .shots img{height:84px;border:1px solid var(--ln);cursor:pointer}
 footer{padding:0 var(--pad) 40px;font-size:12px;color:var(--g2)}
@@ -111,7 +116,8 @@ footer{padding:0 var(--pad) 40px;font-size:12px;color:var(--g2)}
 <script>
 (function(){
 var SRC={instagram:'INSTAGRAM',youtube:'YOUTUBE',web:'WEB'};
-var items=[],view=[],cat='전체',cur=-1;
+var items=[],view=[],cat='전체',cur=-1,gal=[],gi=0;
+function showSlide(){var m=$('media');m.innerHTML='<img src="'+gal[gi]+'" alt="">'+(gal.length>1?'<button class="sb sp" aria-label="이전 장">‹</button><button class="sb sn" aria-label="다음 장">›</button><span class="sc">'+(gi+1)+' / '+gal.length+'</span>':'')}
 var $=function(id){return document.getElementById(id)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function ytId(u){var m=String(u).match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/);return m?m[1]:null}
@@ -141,8 +147,8 @@ function render(){
   });
   $('grid').innerHTML=view.map(function(it,i){
     var t=thumb(it);
-    var reel=/\/reels?\//.test(it.url)||it.source==='youtube';
-    var ic=reel?'<svg class="ic" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>':'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="7" y="7" width="13" height="13" rx="2"/><path d="M4 16V5a1 1 0 0 1 1-1h11"/></svg>';
+    var reel=it.video||it.source==='youtube';var multi=(it.slides||[]).length>1;
+    var ic=!reel&&!multi?'':reel?'<svg class="ic" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>':'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="7" y="7" width="13" height="13" rx="2"/><path d="M4 16V5a1 1 0 0 1 1-1h11"/></svg>';
     var body=t?'<img loading="lazy" src="'+esc(t)+'" alt="">':'<span class="txt"><em>'+(SRC[it.source]||'WEB')+'</em><b>'+esc(it.title)+'</b><i>'+esc(it.account||'')+'</i></span>';
     return '<button class="card" data-i="'+i+'">'+body+ic+'<span class="hv"><span>'+esc(it.cat)+'</span><b>'+esc(it.title)+'</b></span></button>';
   }).join('');
@@ -152,15 +158,17 @@ function render(){
 function open(i){
   if(i<0||i>=view.length)return;
   cur=i;var it=view[i],m=$('media'),y=ytId(it.url),ig=igPath(it.url);
+  var sl=it.slides||[];
   if(it.source==='youtube'&&y){m.innerHTML='<iframe class="yt" src="https://www.youtube.com/embed/'+y+'" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>'}
-  else if(it.source==='instagram'&&ig&&it.embed!==false){m.innerHTML='<iframe class="ig" src="https://www.instagram.com/'+ig+'/embed/captioned/" scrolling="yes"></iframe>'}
-  else{var t=thumb(it);m.innerHTML=t?'<img src="'+esc(t)+'" alt="">':''}
+  else if(sl.length){gal=sl;gi=0;showSlide()}
+  else{var t=thumb(it);m.innerHTML=t?'<img src="'+esc(t)+'" alt="">':'<div class="nomedia">이미지는 원문에서 확인</div>'}
+  if(it.video||(it.source==='instagram'&&!sl.length)){m.insertAdjacentHTML('beforeend','<a class="vid" href="'+esc(it.url)+'" target="_blank" rel="noopener">▶ 영상은 원문에서 재생</a>')}
   $('dTag').textContent=(SRC[it.source]||'WEB')+' · '+it.cat;
   $('dTitle').textContent=it.title;
   var f=[['출처',it.account],['게시일',it.date],['장소',it.place],['추가',it.added]].filter(function(r){return r[1]});
   $('dFacts').innerHTML=f.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd>'}).join('');
   $('dSum').innerHTML=(it.summary||[]).map(function(s){return '<li>'+esc(s)+'</li>'}).join('');
-  $('dShots').innerHTML=(it.shots||[]).map(function(s){return '<img src="'+esc(s)+'" alt="">'}).join('');
+  $('dShots').innerHTML='';
   $('dGo').href=it.url;
   $('prev').disabled=i===0;$('next').disabled=i===view.length-1;
   $('dv').classList.add('on');document.body.style.overflow='hidden';
@@ -173,6 +181,7 @@ $('q').addEventListener('input',render);$('sort').addEventListener('change',rend
 $('close').addEventListener('click',close);
 $('dv').addEventListener('click',function(e){if(e.target===$('dv'))close()});
 $('prev').addEventListener('click',function(){open(cur-1)});$('next').addEventListener('click',function(){open(cur+1)});
+$('media').addEventListener('click',function(e){var b=e.target.closest('.sb');if(!b)return;e.stopPropagation();gi=(gi+(b.classList.contains('sn')?1:-1)+gal.length)%gal.length;showSlide()});
 $('dShots').addEventListener('click',function(e){if(e.target.tagName==='IMG')$('media').innerHTML='<img src="'+e.target.src+'" alt="">'});
 document.addEventListener('keydown',function(e){if(cur<0)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1)});
 fetch('data.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
