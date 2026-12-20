@@ -76,6 +76,11 @@ main{padding:18px var(--pad) 80px}
 .nomedia{color:#888;font-size:14px}
 .shots{display:flex;gap:6px;overflow-x:auto}
 .shots img{height:84px;border:1px solid var(--ln);cursor:pointer}
+.del{display:none;align-items:center;justify-content:center;gap:6px;border:1px solid #d33;color:#d33;font-weight:700;font-size:14px;padding:11px 16px;border-radius:6px}
+body.admin .del{display:inline-flex}
+.del:disabled{opacity:.5;cursor:default}
+.adm{display:none;font-size:12px;font-weight:700;color:#d33;margin-left:6px}
+body.admin .adm{display:inline}
 footer{padding:0 var(--pad) 40px;font-size:12px;color:var(--g2)}
 </style>
 </head>
@@ -83,7 +88,7 @@ footer{padding:0 var(--pad) 40px;font-size:12px;color:var(--g2)}
 <header>
   <div class="top">
     <h1>#웰니스 트렌드 리서치</h1>
-    <div class="meta">게시물 <b id="cnt">0</b><br>마지막 추가 <span id="upd">-</span></div>
+    <div class="meta">게시물 <b id="cnt">0</b><span class="adm">관리 모드</span><br>마지막 추가 <span id="upd">-</span></div>
   </div>
 </header>
 <div class="tools">
@@ -109,6 +114,7 @@ footer{padding:0 var(--pad) 40px;font-size:12px;color:var(--g2)}
       <ul class="sum" id="dSum"></ul>
       <div class="shots" id="dShots"></div>
       <a class="go" id="dGo" target="_blank" rel="noopener">원문 열기 ↗</a>
+      <button class="del" id="dDel" type="button">이 카드 삭제</button>
       <div class="nav"><button id="prev">← 이전</button><button id="next">다음 →</button></div>
     </div>
   </div>
@@ -186,6 +192,36 @@ $('prev').addEventListener('click',function(){open(cur-1)});$('next').addEventLi
 $('media').addEventListener('click',function(e){var b=e.target.closest('.sb');if(!b)return;e.stopPropagation();gi=(gi+(b.classList.contains('sn')?1:-1)+gal.length)%gal.length;showSlide()});
 $('dShots').addEventListener('click',function(e){if(e.target.tagName==='IMG')$('media').innerHTML='<img src="'+e.target.src+'" alt="">'});
 document.addEventListener('keydown',function(e){if(cur<0)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1)});
+/* 관리 모드: 주소 뒤에 ?admin 을 붙여 한 번 열면 이 기기에 켜짐, ?admin=off 로 끔 */
+var REPO='Djkidult/dcagency',FILE='trend/data.json',TK='trendGhToken',AK='trendAdmin';
+var qs=location.search;
+if(/[?&]admin=off/.test(qs)){localStorage.removeItem(AK);localStorage.removeItem(TK)}
+else if(/[?&]admin/.test(qs)){localStorage.setItem(AK,'1')}
+if(localStorage.getItem(AK))document.body.classList.add('admin');
+function b64dec(b){var bin=atob(b.replace(/\s/g,''));var u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return new TextDecoder().decode(u)}
+function b64enc(str){var u=new TextEncoder().encode(str),bin='';for(var i=0;i<u.length;i+=8192)bin+=String.fromCharCode.apply(null,u.subarray(i,i+8192));return btoa(bin)}
+function gh(path,opt,tok){opt=opt||{};opt.headers={'Authorization':'Bearer '+tok,'Accept':'application/vnd.github+json'};return fetch('https://api.github.com/repos/'+REPO+'/contents/'+path+'?ref=main&t='+Date.now(),opt)}
+function delCard(){
+  if(cur<0)return;var it=view[cur];
+  if(!confirm('"'+it.title+'"\n이 카드를 보드에서 삭제할까요?'))return;
+  var tok=localStorage.getItem(TK);
+  if(!tok){tok=(prompt('처음 한 번만: GitHub 토큰을 붙여넣으세요.\n(이 기기에만 저장됩니다)')||'').trim();if(!tok)return;localStorage.setItem(TK,tok)}
+  var btn=$('dDel');btn.disabled=true;btn.textContent='삭제 중…';
+  gh(FILE,{},tok).then(function(r){if(r.status===401||r.status===403||r.status===404){localStorage.removeItem(TK);throw new Error('토큰이 맞지 않거나 권한이 없습니다. 다시 시도하면 토큰을 새로 묻습니다.')}if(!r.ok)throw new Error('불러오기 실패 ('+r.status+')');return r.json()})
+  .then(function(f){
+    var d=JSON.parse(b64dec(f.content));var before=d.items.length;
+    d.items=d.items.filter(function(x){return x.id!==it.id});
+    if(d.items.length===before)throw new Error('이미 삭제된 카드입니다.');
+    return gh(FILE,{method:'PUT',body:JSON.stringify({message:'trend: 카드 삭제 - '+it.title,content:b64enc(JSON.stringify(d,null,1)),sha:f.sha,branch:'main'})},tok);
+  })
+  .then(function(r){if(!r.ok)throw new Error('저장 실패 ('+r.status+')');
+    items=items.filter(function(x){return x.id!==it.id});$('cnt').textContent=items.length;close();render();
+    alert('삭제했습니다. 다른 기기에는 1~2분 뒤 반영됩니다.');
+  })
+  .catch(function(e){alert(e.message)})
+  .then(function(){btn.disabled=false;btn.textContent='이 카드 삭제'});
+}
+$('dDel').addEventListener('click',delCard);
 fetch('data.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
   items=(d.items||[]).map(function(it,n){it.n=n;return it});
   $('cnt').textContent=items.length;
