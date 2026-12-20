@@ -30,15 +30,16 @@ select{border:1px solid var(--ln);border-radius:99px;padding:8px 12px;font:inher
 main{padding:18px var(--pad) 80px}
 .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
 @media(max-width:1100px){.grid{grid-template-columns:repeat(4,1fr)}}
-@media(max-width:800px){.grid{grid-template-columns:repeat(3,1fr);gap:3px}}
-@media(max-width:480px){.grid{grid-template-columns:repeat(3,1fr);gap:2px}}
+
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr);gap:4px}}
 .card{position:relative;aspect-ratio:3/4;overflow:hidden;background:#111;color:#fff;text-align:left;display:block;width:100%;border-radius:4px}
 .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .card .ic{position:absolute;top:8px;right:8px;width:20px;height:20px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
-.card .hv{position:absolute;inset:0;background:rgba(0,0,0,.55);opacity:0;transition:opacity .2s;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:14px}
-.card:hover .hv,.card:focus-visible .hv{opacity:1}
-.card .hv b{font-size:clamp(13px,1.1vw,16px);font-weight:700;line-height:1.35}
-.card .hv span{font-size:12px;color:rgba(255,255,255,.75);font-weight:600}
+.card .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 15%,rgba(0,0,0,.62) 45%,rgba(0,0,0,.92) 100%);display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:clamp(10px,1.2vw,16px)}
+.card .ov span{font-size:clamp(10px,.85vw,12px);color:rgba(255,255,255,.78);font-weight:700;letter-spacing:.02em}
+.card .ov b{font-size:clamp(14px,1.35vw,20px);font-weight:750;line-height:1.28;letter-spacing:-.03em;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+.card .ov i{font-style:normal;font-size:clamp(10px,.85vw,12px);color:rgba(255,255,255,.6);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.card:hover img{transform:scale(1.04)}.card img{transition:transform .3s}
 .card .txt{position:absolute;inset:0;padding:16px;display:flex;flex-direction:column;justify-content:space-between;background:#151515}
 .card .txt em{font-style:normal;font-size:11px;font-weight:700;color:rgba(255,255,255,.55);letter-spacing:.03em}
 .card .txt b{font-size:clamp(16px,1.55vw,24px);font-weight:750;line-height:1.3;letter-spacing:-.03em}
@@ -149,8 +150,9 @@ function render(){
     var t=thumb(it);
     var reel=it.video||it.source==='youtube';var multi=(it.slides||[]).length>1;
     var ic=!reel&&!multi?'':reel?'<svg class="ic" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>':'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="7" y="7" width="13" height="13" rx="2"/><path d="M4 16V5a1 1 0 0 1 1-1h11"/></svg>';
-    var body=t?'<img loading="lazy" src="'+esc(t)+'" alt="">':'<span class="txt"><em>'+(SRC[it.source]||'WEB')+'</em><b>'+esc(it.title)+'</b><i>'+esc(it.account||'')+'</i></span>';
-    return '<button class="card" data-i="'+i+'">'+body+ic+'<span class="hv"><span>'+esc(it.cat)+'</span><b>'+esc(it.title)+'</b></span></button>';
+    var body=t?'<img loading="lazy" src="'+esc(t)+'" alt="">':'<span class="txt"><em>'+esc(it.cat)+'</em><b>'+esc(it.title)+'</b><i>'+esc(it.account||'')+'</i></span>';
+    var ov=t?'<span class="ov"><span>'+esc(it.cat)+'</span><b>'+esc(it.title)+'</b><i>'+esc(it.account||'')+'</i></span>':'';
+    return '<button class="card" data-i="'+i+'" title="'+esc(it.title)+'">'+body+ov+ic+'</button>';
   }).join('');
   $('empty').hidden=view.length>0;
   chips();
