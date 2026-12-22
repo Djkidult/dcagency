@@ -2008,8 +2008,10 @@
    "id": "careet-2029",
    "source": "web",
    "url": "https://www.careet.net/2029",
-   "thumb": "",
-   "slides": [],
+   "thumb": "img/careet-2029/thumb.jpg",
+   "slides": [
+    "img/careet-2029/1.jpg"
+   ],
    "video": false,
    "title": "사우나 다음 웰니스는 차(茶), 야외 다도·다회가 뜬다",
    "account": "캐릿(careet)",
