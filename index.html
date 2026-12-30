@@ -2,355 +2,290 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="DreamCatcher Agency - Make Something Out of Nothing">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DreamCatcher Agency | Make Something Out of Nothing</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="DreamCatcher Agency - Make Something Out of Nothing. 종합 크리에이티브 프로덕션 &amp; AI 스튜디오">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/42dot-sans@6.0.1/index.css">
 <style>
-*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 80px; }
-body { font-family: 'Noto Sans KR', sans-serif; background: #0a0a0a; color: #e0e0e0; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
-a { color: inherit; text-decoration: none; }
-img { max-width: 100%; display: block; }
-:root { --black: #0a0a0a; --dark: #111111; --dark-gray: #1a1a1a; --mid-gray: #2a2a2a; --light-gray: #888; --white: #f0f0f0; --accent: #d4a853; --accent-glow: rgba(212,168,83,0.15); --section-padding: clamp(80px, 10vw, 140px); }
-body::after { content: ''; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E"); pointer-events: none; z-index: 9999; }
+@font-face{font-family:"Gasoek One";src:url(https://cdn.jsdelivr.net/npm/@fontsource/gasoek-one@6.0.1/files/gasoek-one-latin-400-normal.woff2) format("woff2");font-display:swap}
+/* 42dot Sans는 대문자 I에 가로획이 있어 I만 Figtree로 대체 */
+@font-face{font-family:"DC I";src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@6.0.1/files/figtree-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0049;size-adjust:101%}
+:root{--ink:#000;--bg:#fff;--line:#000;--soft:#5c5c5c;--g:clamp(16px,2.8vw,48px);--sp:clamp(96px,13vw,208px);--ease:cubic-bezier(.2,.8,.2,1)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);color-scheme:light;font:350 17px/1.7 "DC I","42dot Sans Variable","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}ul{list-style:none}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+section{padding:var(--sp) var(--g) 0}
+.tag{font-size:15px;line-height:1.4;font-weight:500}
+.big{font-weight:300;font-size:clamp(38px,6.6vw,112px);line-height:1.08;letter-spacing:-.045em}
+.big span{display:block}.big span+span{padding-left:1.6em}
+.ini{font:400 1em/1 "Gasoek One","42dot Sans Variable",sans-serif;letter-spacing:-.01em;white-space:nowrap;transform:translateY(-.075em)}
+.nb{white-space:nowrap}
+.go{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-weight:520;font-size:15px}
+.br{position:relative;display:grid;place-items:center;width:26px;height:26px;flex:none;background:linear-gradient(currentColor,currentColor) 0 0/7px 1.5px,linear-gradient(currentColor,currentColor) 0 0/1.5px 7px,linear-gradient(currentColor,currentColor) 100% 0/7px 1.5px,linear-gradient(currentColor,currentColor) 100% 0/1.5px 7px,linear-gradient(currentColor,currentColor) 0 100%/7px 1.5px,linear-gradient(currentColor,currentColor) 0 100%/1.5px 7px,linear-gradient(currentColor,currentColor) 100% 100%/7px 1.5px,linear-gradient(currentColor,currentColor) 100% 100%/1.5px 7px;background-repeat:no-repeat;transition:transform .4s var(--ease)}
+.br svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2}
+a:hover>.br{transform:rotate(90deg)}a:hover>.br svg{transform:rotate(-90deg)}.br svg{transition:transform .4s var(--ease)}
+.js .up{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}.js .up.on{opacity:1;transform:none}
 
-.nav { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; padding: 0 40px; height: 72px; display: flex; align-items: center; justify-content: space-between; transition: background 0.4s, backdrop-filter 0.4s; }
-.nav.scrolled { background: rgba(10,10,10,0.92); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(212,168,83,0.1); }
-.nav-logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; letter-spacing: 3px; color: var(--white); }
-.nav-logo span { color: var(--accent); }
-.nav-links { display: flex; gap: 32px; list-style: none; }
-.nav-links a { font-size: 0.75rem; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: var(--light-gray); transition: color 0.3s; position: relative; }
-.nav-links a::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 1px; background: var(--accent); transition: width 0.3s; }
-.nav-links a:hover { color: var(--white); }
-.nav-links a:hover::after { width: 100%; }
-.nav-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; z-index: 1001; }
-.nav-toggle span { width: 24px; height: 2px; background: var(--white); transition: 0.3s; }
-.nav-toggle.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
-.nav-toggle.active span:nth-child(2) { opacity: 0; }
-.nav-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;gap:clamp(20px,5vw,88px);padding:18px var(--g);color:#fff;mix-blend-mode:difference;font-size:15px;font-weight:400}
+nav.w8{mix-blend-mode:normal;text-shadow:0 0 14px #0007}
+nav .logo{display:flex;align-items:center;gap:10px;margin-right:auto;font-weight:500;font-size:18px;letter-spacing:-.03em;min-height:44px}
+nav ul{display:flex;gap:22px}nav ul a{display:block;padding:10px 0}nav ul a:hover{text-decoration:underline;text-underline-offset:5px}
+nav .c{font-weight:520;border-bottom:1.5px solid}
+nav button{display:none;background:none;border:0;color:inherit;font:inherit;font-weight:520;min-width:44px;min-height:44px;text-align:right;cursor:pointer}
+#menu{position:fixed;inset:0;z-index:40;background:#fff;display:none;flex-direction:column;justify-content:center;gap:4px;padding:var(--g);font-size:44px;line-height:1.25;font-weight:300;letter-spacing:-.04em}
+#menu.open{display:flex}
 
-.hero { position: relative; height: 100vh; min-height: 600px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-.hero-bg { position: absolute; inset: 0; z-index: 0; }
-.hero-bg::before { content: ''; position: absolute; inset: -50%; background: radial-gradient(ellipse 600px 600px at 20% 50%, rgba(212,168,83,0.15), transparent), radial-gradient(ellipse 800px 800px at 80% 20%, rgba(100,60,20,0.12), transparent), radial-gradient(ellipse 500px 500px at 60% 80%, rgba(212,168,83,0.08), transparent); animation: heroShift 12s ease-in-out infinite alternate; }
-.hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.6) 50%, rgba(10,10,10,0.95) 100%); }
-@keyframes heroShift { 0% { transform: translate(0, 0) scale(1); } 33% { transform: translate(-5%, 3%) scale(1.05); } 66% { transform: translate(3%, -2%) scale(1.02); } 100% { transform: translate(-2%, -3%) scale(1.08); } }
-.particles { position: absolute; inset: 0; z-index: 1; }
-.particle { position: absolute; width: 2px; height: 2px; background: var(--accent); border-radius: 50%; opacity: 0; animation: particleFloat linear infinite; }
-@keyframes particleFloat { 0% { opacity: 0; transform: translateY(100vh) scale(0); } 10% { opacity: 0.6; } 90% { opacity: 0.6; } 100% { opacity: 0; transform: translateY(-20vh) scale(1); } }
-.hero-scanline { position: absolute; inset: 0; z-index: 1; overflow: hidden; }
-.hero-scanline::before { content: ''; position: absolute; top: 0; left: -100%; width: 50%; height: 100%; background: linear-gradient(90deg, transparent, rgba(212,168,83,0.03), transparent); animation: scanMove 8s linear infinite; transform: skewX(-15deg); }
-@keyframes scanMove { 0% { left: -50%; } 100% { left: 150%; } }
-.hero-content { position: relative; z-index: 2; text-align: center; padding: 0 20px; }
-.hero-pre { font-family: 'Oswald', sans-serif; font-size: clamp(0.7rem, 1.2vw, 0.85rem); font-weight: 300; letter-spacing: 8px; text-transform: uppercase; color: var(--accent); margin-bottom: 24px; opacity: 0; animation: fadeUp 1s 0.3s forwards; }
-.hero-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(3rem, 9vw, 8rem); line-height: 0.95; letter-spacing: 6px; color: var(--white); margin-bottom: 20px; opacity: 0; animation: fadeUp 1s 0.6s forwards; }
-.hero-title em { font-style: normal; color: var(--accent); }
-.hero-slogan { font-family: 'Oswald', sans-serif; font-size: clamp(1rem, 2vw, 1.5rem); font-weight: 300; letter-spacing: 6px; text-transform: uppercase; color: var(--light-gray); margin-bottom: 48px; opacity: 0; animation: fadeUp 1s 0.9s forwards; }
-.hero-divider { width: 60px; height: 1px; background: var(--accent); margin: 0 auto 32px; opacity: 0; animation: fadeUp 1s 1.1s forwards; }
-.hero-scroll { opacity: 0; animation: fadeUp 1s 1.4s forwards; }
-.hero-scroll a { display: inline-flex; flex-direction: column; align-items: center; gap: 8px; font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; color: var(--light-gray); transition: color 0.3s; }
-.hero-scroll a:hover { color: var(--accent); }
-.scroll-line { width: 1px; height: 40px; background: linear-gradient(to bottom, var(--accent), transparent); animation: scrollPulse 2s ease-in-out infinite; }
-@keyframes scrollPulse { 0%, 100% { opacity: 0.3; transform: scaleY(0.6); } 50% { opacity: 1; transform: scaleY(1); } }
-@keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+/* hero */
+.hero{height:210vh;height:210svh;padding:0;--p:0;--w0:min(43vw,76svh);--h0:min(24.2vw,42.75svh);--fs:min(13.4vw,25svh)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.hero h1{font:inherit}
+.w{position:absolute;font-weight:300;font-size:var(--fs);line-height:.76;letter-spacing:-.05em;white-space:nowrap}
+.w1{left:8.5vw;bottom:calc(50% + var(--h0)/2 + 2.6svh)}
+.w2{right:6.5vw;top:calc(50% + var(--h0)/2 + 2.6svh)}
+.w span{display:block;padding-top:.02em}
+.clip{overflow:hidden}
+.js .clip span{animation:rise 1.1s var(--ease) both}.js .w2 span{animation-delay:.12s}
+@keyframes rise{from{transform:translateY(105%)}}
+.box{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;overflow:hidden;background:#111;container-type:size;width:calc(var(--w0) + (100vw - var(--w0))*var(--p));height:calc(var(--h0) + (100% - var(--h0))*var(--p))}
+.box .pic,.mark{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .2s}
+.box .pic{object-fit:cover}.box .on{opacity:1}
+.mark{display:grid;place-items:center;background:#000;color:#fff}.mark .ini{font-size:min(98cqh,56cqw)}
+.box::after{content:"";position:absolute;inset:0 0 auto;height:150px;background:linear-gradient(#0009,#0000);opacity:var(--p)}
+.side{position:absolute;top:50%;translate:0 -50%;font-size:15px;line-height:1.3;font-weight:350;letter-spacing:-.01em}.side strong{font-weight:520}
+.sl{left:var(--g)}.sr{right:var(--g)}
 
-section { padding: var(--section-padding) 0; }
-.container { max-width: 1200px; margin: 0 auto; padding: 0 40px; }
-.section-label { font-family: 'Oswald', sans-serif; font-size: 0.7rem; font-weight: 400; letter-spacing: 6px; text-transform: uppercase; color: var(--accent); margin-bottom: 16px; }
-.section-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(2.2rem, 5vw, 3.5rem); letter-spacing: 3px; color: var(--white); margin-bottom: 48px; line-height: 1.1; }
-.section-divider { width: 40px; height: 1px; background: var(--accent); margin-bottom: 32px; }
-.reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.8s, transform 0.8s; }
-.reveal.visible { opacity: 1; transform: translateY(0); }
+/* marquee */
+.mq{overflow:hidden;white-space:nowrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:0}
+.mq div{display:inline-flex;animation:mq 42s linear infinite;font-weight:300;font-size:clamp(34px,5vw,84px);letter-spacing:-.04em;line-height:1.1;padding:18px 0}
+.mq span{padding-right:.95em}.mq:hover div{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
 
-#about { background: var(--dark); }
-.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
-.about-text p { font-size: 1rem; line-height: 2; color: #bbb; font-weight: 300; margin-bottom: 24px; }
-.about-text p strong { color: var(--white); font-weight: 500; }
-.about-ai-badge { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; padding: 12px 20px; border: 1px solid rgba(212,168,83,0.3); background: rgba(212,168,83,0.05); font-size: 0.8rem; color: var(--accent); letter-spacing: 1px; }
-.pulse-dot { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; animation: pulse 2s ease-in-out infinite; }
-@keyframes pulse { 0%, 100% { opacity: 0.4; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.2); } }
-.about-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 48px; }
-.stat-item { padding: 28px; border: 1px solid var(--mid-gray); transition: border-color 0.3s, transform 0.3s; }
-.stat-item:hover { border-color: var(--accent); transform: translateY(-4px); }
-.stat-number { font-family: 'Bebas Neue', sans-serif; font-size: 2.5rem; color: var(--accent); line-height: 1; margin-bottom: 8px; }
-.stat-label { font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; color: var(--light-gray); }
+/* about */
+.two{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;margin-top:clamp(48px,7vw,112px)}
+.two>.r{grid-column:7/13}.two>.l{grid-column:1/6}
+.txt p+p{margin-top:1.3em}.txt{font-size:clamp(17px,1.35vw,21px);line-height:1.75}.txt strong{font-weight:520}
+.st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(64px,8vw,128px)}
+.st div{border-top:1px solid;padding-top:14px}.st b{display:block;font-weight:300;font-size:clamp(38px,5.4vw,88px);line-height:1.1;letter-spacing:-.05em}.st span{font-size:15px}
 
-#ceo { background: var(--black); position: relative; }
-#ceo::before { content: '\201C'; position: absolute; top: 60px; left: 40px; font-family: 'Bebas Neue', sans-serif; font-size: 20rem; color: rgba(212,168,83,0.04); line-height: 1; pointer-events: none; }
-.ceo-content { max-width: 800px; }
-.ceo-message { font-size: clamp(1rem, 1.5vw, 1.15rem); line-height: 2.2; color: #bbb; font-weight: 300; margin-bottom: 40px; }
-.ceo-message em { font-style: normal; color: var(--accent); font-weight: 500; }
-.ceo-sign { display: flex; align-items: center; gap: 20px; }
-.ceo-sign-line { width: 40px; height: 1px; background: var(--accent); }
-.ceo-name { font-family: 'Oswald', sans-serif; font-size: 1rem; letter-spacing: 3px; color: var(--white); }
-.ceo-role { font-size: 0.75rem; color: var(--light-gray); letter-spacing: 2px; margin-top: 4px; }
+/* ceo */
+.q{font-weight:300;font-size:clamp(21px,2.35vw,36px);line-height:1.55;letter-spacing:-.025em}.q p+p{margin-top:1.1em}
+.sig{margin-top:48px;font-size:15px;line-height:1.5}.sig strong{display:block;font-weight:520}
 
-#services { background: var(--dark); }
-.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
-.service-card { padding: 48px 24px; border: 1px solid var(--mid-gray); margin-left: -1px; margin-top: -1px; text-align: center; transition: background 0.4s, border-color 0.4s; position: relative; overflow: hidden; }
-.service-card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: var(--accent); transform: scaleX(0); transition: transform 0.4s; transform-origin: left; }
-.service-card:hover { background: rgba(212,168,83,0.05); border-color: var(--accent); z-index: 1; }
-.service-card:hover::before { transform: scaleX(1); }
-.service-card.featured { background: rgba(212,168,83,0.04); border-color: rgba(212,168,83,0.2); }
-.service-card.featured::after { content: 'NEW'; position: absolute; top: 12px; right: 12px; font-family: 'Oswald', sans-serif; font-size: 0.55rem; letter-spacing: 2px; color: var(--black); background: var(--accent); padding: 2px 8px; }
-.service-icon { font-size: 2rem; margin-bottom: 20px; display: block; }
-.service-name-en { font-family: 'Oswald', sans-serif; font-size: 0.95rem; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: var(--white); margin-bottom: 8px; }
-.service-name-kr { font-size: 0.75rem; color: var(--light-gray); }
-.service-detail { font-size: 0.7rem; color: #666; margin-top: 12px; line-height: 1.6; }
+/* services */
+.sv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;margin-top:clamp(48px,7vw,112px)}
+.sv li{border-top:1px solid;padding:16px 0 clamp(56px,6vw,96px)}
+.sv h3{font-weight:300;font-size:clamp(28px,2.9vw,46px);letter-spacing:-.045em;line-height:1.1}
+.sv h4{font-size:17px;font-weight:520;margin:clamp(28px,3.4vw,56px) 0 4px}.sv p{font-size:16px;line-height:1.65;color:var(--soft)}
 
-#portfolio { background: var(--black); }
-.portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
-.portfolio-item { position: relative; aspect-ratio: 4/3; overflow: hidden; background: var(--dark-gray); cursor: pointer; }
-.portfolio-item.featured-project { grid-column: span 2; }
-.portfolio-item-bg { position: absolute; inset: 0; background-size: cover; background-position: center; transition: transform 0.6s, filter 0.6s; filter: brightness(0.5) saturate(0.7); }
-.portfolio-item:hover .portfolio-item-bg { transform: scale(1.08); filter: brightness(0.7) saturate(1); }
-.portfolio-item-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.2) 60%); display: flex; flex-direction: column; justify-content: flex-end; padding: 28px; transition: background 0.4s; }
-.portfolio-item:hover .portfolio-item-overlay { background: linear-gradient(to top, rgba(10,10,10,0.98) 0%, rgba(10,10,10,0.4) 60%); }
-.portfolio-category { font-family: 'Oswald', sans-serif; font-size: 0.6rem; letter-spacing: 3px; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
-.portfolio-name { font-family: 'Oswald', sans-serif; font-size: 1.1rem; font-weight: 500; letter-spacing: 1px; color: var(--white); margin-bottom: 6px; }
-.portfolio-item.featured-project .portfolio-name { font-size: 1.4rem; }
-.portfolio-desc { font-size: 0.75rem; color: var(--light-gray); line-height: 1.6; opacity: 0; transform: translateY(10px); transition: 0.4s; }
-.portfolio-item:hover .portfolio-desc { opacity: 1; transform: translateY(0); }
-.portfolio-badge { display: inline-block; font-family: 'Oswald', sans-serif; font-size: 0.55rem; letter-spacing: 2px; text-transform: uppercase; background: var(--accent); color: var(--black); padding: 3px 10px; margin-bottom: 10px; width: fit-content; }
+/* work */
+#portfolio{padding-inline:0}#portfolio>.hd{padding:0 var(--g)}
+.wk{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));margin-top:clamp(48px,7vw,112px)}
+.wk article{display:block}
+.ph{position:relative;overflow:hidden;background:#f1f1f1}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),opacity .5s}
+.ph img+img{position:absolute;inset:0;opacity:0}
+article:hover .ph img:first-child{transform:scale(1.035)}article:hover .ph img+img{opacity:1}
+.cap{padding:16px var(--g) clamp(40px,5vw,80px) 0;max-width:560px}
+.cap h3{font-size:19px;font-weight:520;letter-spacing:-.02em;line-height:1.35}.cap sup{font-weight:350;font-size:13px;margin-left:6px;vertical-align:super;line-height:0}
+.cap i{font-style:normal;font-size:15px;display:block;line-height:1.5}.cap p{font-size:15px;line-height:1.6;color:var(--soft);margin-top:6px}
+.a1{grid-column:1/11}.a1 .ph{aspect-ratio:4/5}.a1 .cap,.a3 .cap,.a5 .cap{padding-left:var(--g)}
+.a2{grid-column:11/25}.a2 .ph{aspect-ratio:7/5}.a2 .cap,.a4 .cap,.a6 .cap{padding-left:20px}
+.a3{grid-column:1/13;margin-top:-4vw}.a3 .ph{aspect-ratio:8/5}
+.a4{grid-column:13/25;margin-top:8vw}.a4 .ph{aspect-ratio:5/3}
+.a5{grid-column:1/9}.a5 .ph{aspect-ratio:1/1;background:#fff;border-block:1px solid}.a5 .ph img{object-fit:contain;padding:6%}
+.a6{grid-column:9/25}.a6 .ph{aspect-ratio:16/9}
+.a7{grid-column:5/17}.a7 .ph{aspect-ratio:5/3;background:#fff;border:1px solid}
+.a8{grid-column:17/25;margin-top:6vw}.a8 .ph{aspect-ratio:4/5;background:#000;color:#fff;display:grid;place-items:center;container-type:size}.a8 .ini{font-size:58cqw}
+.a8 .cap{padding-left:20px}
 
-#clients { background: var(--dark); }
-.clients-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
-.client-item { display: flex; align-items: center; justify-content: center; padding: 40px 20px; border: 1px solid var(--mid-gray); margin-left: -1px; margin-top: -1px; transition: border-color 0.3s, background 0.3s; }
-.client-item:hover { border-color: rgba(212,168,83,0.3); background: rgba(212,168,83,0.03); }
-.client-name { font-family: 'Oswald', sans-serif; font-size: 1rem; font-weight: 400; letter-spacing: 3px; text-transform: uppercase; color: var(--light-gray); transition: color 0.3s; text-align: center; }
-.client-item:hover .client-name { color: var(--white); }
+/* clients */
+#clients{padding-inline:0}#clients>.tag{padding:0 var(--g) 20px}
+/* history */
+.hs li{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;border-top:1px solid;padding:14px 0 26px}
+.hs li:last-child{border-bottom:1px solid}.hs{margin-top:clamp(48px,7vw,112px)}
+.hs b{grid-column:1/7;font-weight:300;font-size:clamp(34px,4.6vw,76px);letter-spacing:-.05em;line-height:1.1}.hs p{grid-column:7/13;font-size:17px;padding-top:8px}
 
-#history { background: var(--black); }
-.timeline { position: relative; padding-left: 60px; }
-.timeline::before { content: ''; position: absolute; left: 20px; top: 0; width: 1px; height: 100%; background: linear-gradient(to bottom, var(--accent), var(--mid-gray)); }
-.timeline-item { position: relative; margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.03); }
-.timeline-item:last-child { margin-bottom: 0; border-bottom: none; }
-.timeline-dot { position: absolute; left: -46px; top: 4px; width: 10px; height: 10px; border: 2px solid var(--accent); border-radius: 50%; background: var(--black); transition: background 0.3s; }
-.timeline-item:hover .timeline-dot { background: var(--accent); }
-.timeline-item.highlight .timeline-dot { background: var(--accent); box-shadow: 0 0 12px var(--accent-glow); }
-.timeline-date { font-family: 'Bebas Neue', sans-serif; font-size: 1.3rem; letter-spacing: 2px; color: var(--accent); margin-bottom: 8px; }
-.timeline-event { font-size: 0.95rem; color: #bbb; font-weight: 300; line-height: 1.6; }
+/* dojun */
+#dojun{background:#000;color:#fff;margin-top:var(--sp);padding-bottom:var(--sp)}
+.ap{margin-top:clamp(64px,8vw,128px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px}
+.ap li{border-top:1px solid;padding-top:16px}.ap h3{font-weight:300;font-size:clamp(34px,4.6vw,76px);letter-spacing:-.05em;line-height:1.1}.ap p{margin-top:clamp(24px,3vw,48px);font-size:16px;line-height:1.7;max-width:26em;color:#c9c9c9}
+.ln{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:36px}
 
-#contact { background: var(--dark); }
-.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
-.contact-info-list { list-style: none; display: flex; flex-direction: column; gap: 28px; }
-.contact-info-item { display: flex; gap: 20px; align-items: flex-start; }
-.contact-icon { width: 20px; flex-shrink: 0; text-align: center; color: var(--accent); font-size: 0.9rem; margin-top: 2px; }
-.contact-label { font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; color: var(--light-gray); margin-bottom: 4px; }
-.contact-value { font-size: 0.95rem; color: var(--white); font-weight: 300; line-height: 1.6; }
-.contact-value a { transition: color 0.3s; }
-.contact-value a:hover { color: var(--accent); }
-.map-container { background: var(--mid-gray); border-radius: 4px; overflow: hidden; min-height: 360px; }
-.map-container iframe { width: 100%; height: 100%; min-height: 360px; border: none; filter: grayscale(0.8) brightness(0.7) contrast(1.2); transition: filter 0.4s; }
-.map-container:hover iframe { filter: grayscale(0.3) brightness(0.85) contrast(1.1); }
+/* contact */
+#contact{padding-bottom:var(--g)}
+.ct{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-top:28px}
+.ct .br{width:clamp(84px,9vw,140px);height:clamp(84px,9vw,140px);background-size:16px 2px,2px 16px,16px 2px,2px 16px,16px 2px,2px 16px,16px 2px,2px 16px}.ct .br svg{width:42%;height:42%;stroke-width:1.2}
+.ft{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:40px 24px;margin-top:clamp(80px,10vw,160px);font-size:16px;line-height:1.6}
+.ft div:nth-child(1){grid-column:7/10}.ft div:nth-child(2){grid-column:10/13}.ft strong{display:block;margin-bottom:6px;font-weight:520}.ft a:hover{text-decoration:underline;text-underline-offset:4px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 32px;padding:clamp(80px,10vw,160px) var(--g) 28px;font-size:14px}
+footer .m{display:flex;align-items:center;gap:14px;font-size:clamp(24px,2.6vw,40px);font-weight:500;letter-spacing:-.045em;line-height:1}
+footer a{display:inline-flex;min-height:44px;align-items:center;font-weight:520}
 
-.footer { background: var(--black); padding: 40px 0; border-top: 1px solid var(--mid-gray); }
-.footer-inner { display: flex; justify-content: space-between; align-items: center; }
-.footer-logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.2rem; letter-spacing: 3px; color: var(--light-gray); }
-.footer-logo span { color: var(--accent); }
-.footer-copy { font-size: 0.7rem; color: #555; letter-spacing: 1px; }
-
-@media (max-width: 1024px) { .portfolio-grid { grid-template-columns: repeat(2, 1fr); } .portfolio-item.featured-project { grid-column: span 2; } }
-@media (max-width: 768px) {
-  .container { padding: 0 24px; } .nav { padding: 0 24px; }
-  .nav-links { position: fixed; top: 0; right: -100%; width: 280px; height: 100vh; background: rgba(10,10,10,0.98); backdrop-filter: blur(20px); flex-direction: column; justify-content: center; align-items: center; gap: 28px; transition: right 0.4s; }
-  .nav-links.open { right: 0; } .nav-links a { font-size: 0.9rem; } .nav-toggle { display: flex; }
-  .about-grid { grid-template-columns: 1fr; gap: 48px; }
-  .services-grid { grid-template-columns: repeat(2, 1fr); } .service-card { padding: 32px 16px; }
-  .portfolio-grid { grid-template-columns: 1fr 1fr; } .portfolio-item.featured-project { grid-column: span 2; }
-  .clients-grid { grid-template-columns: repeat(2, 1fr); }
-  .contact-grid { grid-template-columns: 1fr; gap: 48px; }
-  .footer-inner { flex-direction: column; gap: 16px; text-align: center; }
+@media(max-width:1000px){nav ul,nav .c{display:none}nav button{display:block}}
+@media(max-width:760px){
+body{font-size:16px}
+.hero{--w0:calc(100vw - 2*var(--g));--h0:46svh;--fs:20.2vw}
+.w1{left:var(--g);bottom:calc(50% + var(--h0)/2 + 14px)}.w2{right:var(--g);top:calc(50% + var(--h0)/2 + 14px)}
+.side{top:auto;translate:none;bottom:28px;font-size:13px}.side strong{display:block}.sr{text-align:right}
+.big span+span{padding-left:.7em}
+.two>.l,.two>.r{grid-column:1/-1}.two>.r{margin-top:36px}
+.st{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 16px}
+.sv,.ap{grid-template-columns:minmax(0,1fr)}.sv li{padding-bottom:40px}.sv h4{margin-top:18px}.ap li{padding-bottom:40px}.ap p{margin-top:14px}
+.wk{display:block}.wk article{margin-top:0}.wk article .ph{aspect-ratio:4/3}.wk .a1 .ph,.wk .a8 .ph{aspect-ratio:4/5}.wk .a5 .ph{aspect-ratio:16/10}.wk .a7 .ph{aspect-ratio:5/3}
+.wk article:nth-child(even){margin-left:14vw}.wk article:nth-child(4n+3){margin-right:14vw}
+.wk article .cap{padding:12px var(--g) 52px}.wk article:nth-child(even) .cap{padding-left:0}
+.hs b{grid-column:1/5}.hs p{grid-column:5/13;font-size:16px;padding-top:5px}
+.ct{flex-direction:column;align-items:flex-start}
+.ft div:nth-child(1),.ft div:nth-child(2){grid-column:1/-1}
 }
-@media (max-width: 480px) {
-  .services-grid { grid-template-columns: 1fr; }
-  .portfolio-grid { grid-template-columns: 1fr; } .portfolio-item.featured-project { grid-column: span 1; }
-  .clients-grid { grid-template-columns: 1fr 1fr; }
-  .about-stats { grid-template-columns: 1fr; }
-  .hero-title { letter-spacing: 2px; }
-}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .up{opacity:1;transform:none}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ar" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol></svg>
 
-<nav class="nav" id="nav">
-  <div class="nav-logo">DREAM<span>CATCHER</span></div>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="#about" onclick="closeMenu()">About</a></li>
-    <li><a href="#ceo" onclick="closeMenu()">CEO</a></li>
-    <li><a href="#services" onclick="closeMenu()">Services</a></li>
-    <li><a href="#portfolio" onclick="closeMenu()">Portfolio</a></li>
-    <li><a href="#clients" onclick="closeMenu()">Clients</a></li>
-    <li><a href="#history" onclick="closeMenu()">History</a></li>
-    <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
-  </ul>
-  <div class="nav-toggle" id="navToggle" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+<nav aria-label="주 메뉴">
+  <a class="logo" href="#top">DreamCatcher</a>
+  <ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#portfolio">Work</a></li><li><a href="#history">History</a></li><li><a href="#dojun">Studio</a></li></ul>
+  <a class="c" href="#contact">Contact</a>
+  <button id="mb" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
 </nav>
+<div id="menu"><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Work</a><a href="#history">History</a><a href="#dojun">Studio</a><a href="#contact">Contact</a></div>
 
-<section class="hero" id="hero">
-  <div class="hero-bg"></div>
-  <div class="particles" id="particles"></div>
-  <div class="hero-scanline"></div>
-  <div class="hero-content">
-    <p class="hero-pre">Creative Production &amp; AI Studio</p>
-    <h1 class="hero-title">DREAM<em>CATCHER</em><br>AGENCY</h1>
-    <p class="hero-slogan">Make Something Out of Nothing</p>
-    <div class="hero-divider"></div>
-    <div class="hero-scroll"><a href="#about"><span>Scroll</span><div class="scroll-line"></div></a></div>
-  </div>
-</section>
-
-<section id="about">
-  <div class="container">
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <p class="section-label">About Us</p>
-        <h2 class="section-title">세상에 없는 것을<br>만들어 갑니다</h2>
-        <div class="section-divider"></div>
-        <p><strong>드림캐쳐에이젼시</strong>는 2017년 설립 이래, '세상에 없는 것만 좋아하는 망상가들'이 모여 만든 종합 크리에이티브 프로덕션입니다.</p>
-        <p>경기도 파주에 위치한 <strong>약 1,000평 규모의 자체 제작장</strong>을 보유하고 있으며, 목재 CNC와 철재 플라즈마 커팅 장비를 갖추어 디자인부터 제작, 시공까지 원스톱으로 수행합니다.</p>
-        <p>무대 세트 제작, 공간 인테리어, 전시 디자인, 영상 드론 촬영, 공연 기획까지 각 분야의 전문 인력이 하나의 팀으로 움직이며 상상을 현실로 바꿉니다. HDEX Strong Beach, 양양 스마트관광도시, 인천국제공항 T1 아트월, MBC 무대 세트 등 대형 프로젝트를 성공적으로 수행해왔습니다.</p>
-        <p>현재는 <strong>생성형 AI를 활용한 크리에이티브 영역</strong>으로 사업을 확장하고 있습니다. 기존의 물리적 제작 역량에 AI 기반 광고영상, 콘텐츠 제작, 영화 제작을 융합하는 <strong>차세대 크리에이티브 스튜디오</strong>로 진화하고 있습니다.</p>
-        <div class="about-ai-badge"><div class="pulse-dot"></div>AI Creative Studio — Expanding Now</div>
-      </div>
-      <div class="reveal" style="animation-delay: 0.2s;">
-        <div class="about-stats">
-          <div class="stat-item"><div class="stat-number">2017</div><div class="stat-label">설립년도</div></div>
-          <div class="stat-item"><div class="stat-number">1,000<span style="font-size:1.2rem;">평</span></div><div class="stat-label">자체 제작장</div></div>
-          <div class="stat-item"><div class="stat-number">8+</div><div class="stat-label">주요 파트너사</div></div>
-          <div class="stat-item"><div class="stat-number">6</div><div class="stat-label">사업 영역</div></div>
-        </div>
-      </div>
+<header class="hero" id="top">
+  <div class="stage">
+    <h1 aria-label="DREAMCATCHER"><div class="w w1 clip" aria-hidden="true"><span>DREAM</span></div><div class="w w2 clip" aria-hidden="true"><span>CATCHER</span></div></h1>
+    <p class="side sl">A CREATIVE <strong>PRODUCTION STUDIO</strong></p>
+    <p class="side sr">MAKE SOMETHING <strong>OUT OF NOTHING</strong></p>
+    <div class="box" aria-hidden="true">
+      <div class="mark on"><b class="ini">DC</b></div>
+      <img class="pic" src="img/yangyang-2.jpg" alt=""><img class="pic" src="img/mbc.jpg" alt=""><img class="pic" src="img/hdex-2.jpg" alt=""><img class="pic" src="img/yangyang.jpg" alt=""><img class="pic" src="img/namdaecheon.jpg" alt="">
     </div>
   </div>
+</header>
+
+<div class="mq" aria-hidden="true"><div id="m1"><span>Case Studies</span><span>Featured Projects</span><span>Creative Production</span><span>AI Studio</span></div></div>
+
+<main>
+<section id="about">
+  <p class="tag">(About us)</p>
+  <h2 class="big up" style="margin-top:28px"><span>세상에 없는 것을</span><span>만들어 갑니다</span></h2>
+  <div class="two"><div class="r txt up">
+    <p><strong>드림캐쳐에이젼시</strong>는 2017년 설립 이래, '세상에 없는 것만 좋아하는 망상가들'이 모여 만든 종합 크리에이티브 프로덕션입니다.</p>
+    <p>경기도 파주에 위치한 <strong>약 1,000평 규모의 자체 제작장</strong>을 보유하고 있으며, 목재 CNC와 철재 플라즈마 커팅 장비를 갖추어 디자인부터 제작, 시공까지 원스톱으로 수행합니다.</p>
+    <p>현재는 <strong>생성형 AI를 활용한 크리에이티브 영역</strong>으로 사업을 확장하고 있습니다. 기존의 물리적 제작 역량에 AI 기반 광고영상, 콘텐츠 제작, 영화 제작을 융합하는 차세대 크리에이티브 스튜디오로 진화하고 있습니다.</p>
+  </div></div>
+  <div class="st up"><div><b>2017</b><span>설립년도</span></div><div><b>1,000평</b><span>자체 제작장</span></div><div><b>8+</b><span>주요 파트너사</span></div><div><b>6</b><span>사업 영역</span></div></div>
 </section>
 
 <section id="ceo">
-  <div class="container">
-    <div class="ceo-content reveal">
-      <p class="section-label">CEO Message</p>
-      <h2 class="section-title">대표 인사말</h2>
-      <div class="section-divider"></div>
-      <p class="ceo-message">
-        저는 스스로를 '사업가'가 아닌 <em>창작가</em>라고 소개합니다.<br><br>
-        아무것도 없는 빈 공간에 서서, 아직 존재하지 않는 것을 상상하고, 그것을 손으로 만들어내는 일 — 그것이 드림캐쳐가 해온 일의 전부입니다.<br><br>
-        무대 위의 한 장면, 공간을 채우는 하나의 구조물, 해변 위에 세워진 쉼터 하나까지. 우리는 늘 <em>'없는 것을 만드는 사람들'</em>이었습니다.<br><br>
-        1,000평의 제작장은 우리의 상상이 현실이 되는 곳입니다. 나무를 깎고, 철을 자르고, 도면 위의 선 하나가 실제 공간이 되는 그 과정 자체가 드림캐쳐의 정체성입니다.<br><br>
-        이제 우리는 AI라는 새로운 도구를 손에 쥐었습니다. 물리적 공간뿐 아니라, 스크린 위에서도 <em>'없는 것을 만드는 일'</em>을 계속해 나가겠습니다. 감사합니다.
-      </p>
-      <div class="ceo-sign">
-        <div class="ceo-sign-line"></div>
-        <div><div class="ceo-name">KIM SANG WOO</div><div class="ceo-role">대표이사 · 김상우</div></div>
-      </div>
-    </div>
-  </div>
+  <div class="two" style="margin-top:0"><div class="l"><p class="tag">(CEO message)</p></div>
+  <div class="r"><div class="q up">
+    <p>저는 스스로를 '사업가'가 아닌 창작가라고 소개합니다.</p>
+    <p>아무것도 없는 빈 공간에 서서, 아직 존재하지 않는 것을 상상하고, 그것을 손으로 만들어내는 일 — 그것이 드림캐쳐가 해온 일의 전부입니다.</p>
+    <p>1,000평의 제작장은 우리의 상상이 현실이 되는 곳입니다. 나무를 깎고, 철을 자르고, 도면 위의 선 하나가 실제 공간이 되는 그 과정 자체가 드림캐쳐의 정체성입니다.</p>
+    <p>이제 우리는 AI라는 새로운 도구를 손에 쥐었습니다. 물리적 공간뿐 아니라, 스크린 위에서도 '없는 것을 만드는 일'을 계속해 나가겠습니다.</p>
+  </div><p class="sig"><strong>김상우 Kim Sang Woo</strong>대표</p></div></div>
 </section>
 
 <section id="services">
-  <div class="container">
-    <div class="reveal"><p class="section-label">What We Do</p><h2 class="section-title">사업 영역</h2></div>
-    <div class="services-grid reveal">
-      <div class="service-card"><span class="service-icon">🎬</span><div class="service-name-en">Movie · Film</div><div class="service-name-kr">영상 · 영화 제작</div><div class="service-detail">촬영, 편집, 드론 촬영<br>독립 단편영화 제작</div></div>
-      <div class="service-card"><span class="service-icon">🏗️</span><div class="service-name-en">Stage · Interior</div><div class="service-name-kr">무대 · 인테리어</div><div class="service-detail">무대 세트, 공간 인테리어<br>구조물 설계 및 시공</div></div>
-      <div class="service-card"><span class="service-icon">💡</span><div class="service-name-en">Creative</div><div class="service-name-kr">크리에이티브 기획</div><div class="service-detail">공간 기획, 페스티벌 기획<br>브랜드 공간 연출</div></div>
-      <div class="service-card"><span class="service-icon">✏️</span><div class="service-name-en">Design</div><div class="service-name-kr">디자인</div><div class="service-detail">공간 디자인, 사인물 디자인<br>조형물, 가구 디자인</div></div>
-      <div class="service-card"><span class="service-icon">🎭</span><div class="service-name-en">Performance</div><div class="service-name-kr">공연 · 이벤트</div><div class="service-detail">콘서트, 페스티벌<br>이벤트 제작</div></div>
-      <div class="service-card featured"><span class="service-icon">🤖</span><div class="service-name-en">AI Creative</div><div class="service-name-kr">AI 크리에이티브</div><div class="service-detail">생성형 AI 광고영상 제작<br>AI 콘텐츠 · 영화 제작</div></div>
-    </div>
-  </div>
+  <p class="tag">(What we do)</p>
+  <h2 class="big up" style="margin-top:28px"><span>사업</span><span>영역</span></h2>
+  <ul class="sv">
+    <li><h3>Movie · Film</h3><h4>영상 · 영화 제작</h4><p>촬영, 편집, 드론 촬영<br>독립 단편영화 제작</p></li>
+    <li><h3>Stage · Interior</h3><h4>무대 · 인테리어</h4><p>무대 세트, 공간 인테리어<br>구조물 설계 및 시공</p></li>
+    <li><h3>Creative</h3><h4>크리에이티브 기획</h4><p>공간 기획, 페스티벌 기획<br>브랜드 공간 연출</p></li>
+    <li><h3>Design</h3><h4>디자인</h4><p>공간 디자인, 사인물 디자인<br>조형물, 가구 디자인</p></li>
+    <li><h3>Performance</h3><h4>공연 · 이벤트</h4><p>콘서트, 페스티벌<br>이벤트 제작</p></li>
+    <li><h3>AI Creative</h3><h4>AI 크리에이티브</h4><p>생성형 AI 광고영상 제작<br>AI 콘텐츠 · 영화 제작</p></li>
+  </ul>
 </section>
 
 <section id="portfolio">
-  <div class="container" style="max-width:100%; padding:0 40px;">
-    <div class="reveal" style="max-width:1200px; margin:0 auto 48px;">
-      <p class="section-label">Our Work</p><h2 class="section-title">주요 프로젝트</h2>
-    </div>
-  </div>
-  <div class="portfolio-grid reveal">
-    <div class="portfolio-item featured-project"><div class="portfolio-item-bg" style="background: linear-gradient(135deg, #2a1f0a 0%, #1a2a2a 50%, #0d1b2a 100%);"></div><div class="portfolio-item-overlay"><div class="portfolio-badge">Featured</div><span class="portfolio-category">Design · Construction</span><span class="portfolio-name">HDEX Strong Beach @서피비치</span><span class="portfolio-desc">비치 피트니스 공간 풀 디자인·설계·시공 — 게이트, 웰컴센터 백월, 운동기구 조형물, 사인물 제작. 인스타그램 바이럴 화제 프로젝트</span></div></div>
-    <div class="portfolio-item"><div class="portfolio-item-bg" style="background: linear-gradient(135deg, #0a2a1a, #1a2a2a);"></div><div class="portfolio-item-overlay"><span class="portfolio-category">Smart Tourism · 4 Beaches</span><span class="portfolio-name">양양군 스마트관광도시 조성</span><span class="portfolio-desc">남애3리·기사문·죽도·서피비치 4개 해변 — 동남아형 야자수 파라솔 28세트, 조형물 디자인·설계·시공·유지관리</span></div></div>
-    <div class="portfolio-item"><div class="portfolio-item-bg" style="background: linear-gradient(135deg, #1a2a0a, #0a1a2a);"></div><div class="portfolio-item-overlay"><span class="portfolio-category">Public Space</span><span class="portfolio-name">양양 남대천 스마트하천 조성</span><span class="portfolio-desc">방부목 그늘막 파고라 6동, 디자인 벤치 16개, 야자수 파라솔, LED 스트링라이트 포토스팟</span></div></div>
-    <div class="portfolio-item"><div class="portfolio-item-bg" style="background: linear-gradient(135deg, #2a1a0a, #1a1a2a);"></div><div class="portfolio-item-overlay"><span class="portfolio-category">Design · Construction</span><span class="portfolio-name">인천국제공항 T1 아트월</span><span class="portfolio-desc">디자인 제작 시공</span></div></div>
-    <div class="portfolio-item"><div class="portfolio-item-bg" style="background: linear-gradient(135deg, #1a0a2a, #2a1a0a);"></div><div class="portfolio-item-overlay"><span class="portfolio-category">Festival</span><span class="portfolio-name">2024 양양서핑페스티벌</span><span class="portfolio-desc">서핑 페스티벌 기획 및 무대·구조물 제작</span></div></div>
-    <div class="portfolio-item"><div class="portfolio-item-bg" style="background: linear-gradient(135deg, #2a2a0a, #1a0a1a);"></div><div class="portfolio-item-overlay"><span class="portfolio-category">Stage</span><span class="portfolio-name">MBC DMZ POP 콘서트</span><span class="portfolio-desc">무대 세트 디자인 및 제작</span></div></div>
-    <div class="portfolio-item"><div class="portfolio-item-bg" style="background: linear-gradient(135deg, #0a2a1a, #1a2a2a);"></div><div class="portfolio-item-overlay"><span class="portfolio-category">Interior</span><span class="portfolio-name">LG 인화원 사내 방송실</span><span class="portfolio-desc">방송실 설계 및 시공</span></div></div>
-    <div class="portfolio-item"><div class="portfolio-item-bg" style="background: linear-gradient(135deg, #1a1a2a, #2a1a1a);"></div><div class="portfolio-item-overlay"><span class="portfolio-category">Exhibition</span><span class="portfolio-name">에디슨모터스 EVZ 전시</span><span class="portfolio-desc">전시 부스 디자인 및 시공</span></div></div>
-    <div class="portfolio-item"><div class="portfolio-item-bg" style="background: linear-gradient(135deg, #0a1a2a, #1a2a0a);"></div><div class="portfolio-item-overlay"><span class="portfolio-category">Design · Construction</span><span class="portfolio-name">더 앤 리조트 야외풀·공연장</span><span class="portfolio-desc">야외 시설 디자인 및 시공</span></div></div>
-    <div class="portfolio-item featured-project"><div class="portfolio-item-bg" style="background: linear-gradient(135deg, #0a0a1a 0%, #1a0a2a 50%, #2a1a2a 100%);"></div><div class="portfolio-item-overlay"><div class="portfolio-badge">Expanding</div><span class="portfolio-category">AI Creative</span><span class="portfolio-name">AI 크리에이티브 프로덕션</span><span class="portfolio-desc">영상·드론 촬영 베이스 + 생성형 AI 활용 광고영상 제작, 공모전 수상, AI 영화 제작 — 물리적 제작 역량에 AI를 융합한 차세대 크리에이티브 스튜디오로 확장 중</span></div></div>
-    <div class="portfolio-item"><div class="portfolio-item-bg" style="background: linear-gradient(135deg, #1a2a1a, #0a0a2a);"></div><div class="portfolio-item-overlay"><span class="portfolio-category">Film</span><span class="portfolio-name">독립 단편영화</span><span class="portfolio-desc">나의 시월 / 위대한 봉작가 — 제작, 촬영, 편집</span></div></div>
+  <div class="hd"><p class="tag">(Our work)</p><h2 class="big up" style="margin-top:28px"><span>주요</span><span>프로젝트</span></h2></div>
+  <div class="wk">
+    <article class="a1"><div class="ph"><img loading="lazy" src="img/hdex-2.jpg" alt="HDEX Strong Beach 목재 해머 조형물"></div><div class="cap"><h3>HDEX Strong Beach @서피비치<sup>01</sup></h3><i>Design · Construction</i><p>비치 피트니스 공간 풀 <span class="nb">디자인·설계·시공</span>. 게이트, 웰컴센터 백월, 운동기구 조형물, 사인물 제작</p></div></article>
+    <article class="a2"><div class="ph"><img loading="lazy" src="img/yangyang.jpg" alt="양양 해변에 설치된 서핑보드 핀 조형물"><img loading="lazy" src="img/yangyang-2.jpg" alt=""></div><div class="cap"><h3>양양군 스마트관광도시 조성<sup>02</sup></h3><i>Smart Tourism · 4 Beaches</i><p>남애3리·기사문·죽도·서피비치 4개 해변. 야자수 파라솔 28세트, 조형물 <span class="nb">디자인·설계·시공</span></p></div></article>
+    <article class="a3"><div class="ph"><img loading="lazy" src="img/namdaecheon.jpg" alt="양양 남대천 야자수 파라솔과 벤치 설치 현장"><img loading="lazy" src="img/namdaecheon-2.jpg" alt=""></div><div class="cap"><h3>양양 남대천 스마트하천 조성<sup>03</sup></h3><i>Public Space</i><p>방부목 그늘막 파고라 6동, 디자인 벤치, 야자수 파라솔, LED 스트링라이트</p></div></article>
+    <article class="a4"><div class="ph"><img loading="lazy" src="img/icn-2.jpg" alt="인천국제공항 T1 아트월"></div><div class="cap"><h3>인천국제공항 T1 아트월<sup>04</sup></h3><i>Design · Construction</i><p>디자인 제작 시공</p></div></article>
+    <article class="a5"><div class="ph"><img loading="lazy" src="img/festival.jpg" alt="2024 양양서핑페스티벌 체험존 구조물 설계안"></div><div class="cap"><h3>2024 양양서핑페스티벌<sup>05</sup></h3><i>Festival</i><p>서핑 페스티벌 기획 및 무대·구조물 제작</p></div></article>
+    <article class="a6"><div class="ph"><img loading="lazy" src="img/mbc.jpg" alt="MBC DMZ POP 콘서트 무대 디자인"></div><div class="cap"><h3>MBC DMZ POP 콘서트<sup>06</sup></h3><i>Stage</i><p>무대 세트 디자인 및 제작</p></div></article>
+    <article class="a7"><div class="ph"><img loading="lazy" src="img/lg.jpg" alt="LG 인화원 사내 방송실 디자인"></div><div class="cap"><h3>LG 인화원 사내 방송실<sup>07</sup></h3><i>Interior</i><p>방송실 설계 및 시공</p></div></article>
+    <article class="a8"><div class="ph" aria-hidden="true"><b class="ini">AI</b></div><div class="cap"><h3>AI 크리에이티브 프로덕션<sup>08</sup></h3><i>AI Creative</i><p>생성형 AI 활용 광고영상 제작, 공모전 수상, AI 영화 제작</p></div></article>
   </div>
 </section>
 
 <section id="clients">
-  <div class="container">
-    <div class="reveal"><p class="section-label">Trusted By</p><h2 class="section-title">주요 클라이언트 · 파트너</h2></div>
-    <div class="clients-grid reveal">
-      <div class="client-item"><span class="client-name">MBC</span></div>
-      <div class="client-item"><span class="client-name">인천국제공항</span></div>
-      <div class="client-item"><span class="client-name">LG 인화원</span></div>
-      <div class="client-item"><span class="client-name">양양군</span></div>
-      <div class="client-item"><span class="client-name">HDEX</span></div>
-      <div class="client-item"><span class="client-name">OB맥주</span></div>
-      <div class="client-item"><span class="client-name">에디슨모터스</span></div>
-      <div class="client-item"><span class="client-name">라온서피리조트</span></div>
-    </div>
-  </div>
+  <h2 class="tag">(Clients · Partners)</h2>
+  <div class="mq"><div id="m2"><span>MBC</span><span>인천국제공항</span><span>LG 인화원</span><span>양양군</span><span>HDEX</span><span>OB맥주</span><span>에디슨모터스</span><span>라온서피리조트</span></div></div>
 </section>
 
 <section id="history">
-  <div class="container">
-    <div class="reveal"><p class="section-label">Milestones</p><h2 class="section-title">회사 연혁</h2></div>
-    <div class="timeline reveal">
-      <div class="timeline-item highlight"><div class="timeline-dot"></div><div class="timeline-date">2024</div><div class="timeline-event">양양서핑페스티벌 기획 및 제작<br>AI 크리에이티브 사업 영역 확장 — 생성형 AI 광고영상, 공모전 수상, AI 영화 제작</div></div>
-      <div class="timeline-item highlight"><div class="timeline-dot"></div><div class="timeline-date">2023</div><div class="timeline-event">HDEX Strong Beach @서피비치 디자인·설계·시공<br>양양군 스마트관광도시 파라솔 설치 및 유지관리</div></div>
-      <div class="timeline-item highlight"><div class="timeline-dot"></div><div class="timeline-date">2022</div><div class="timeline-event">양양 남대천 스마트하천 조성사업 — 그늘막·파고라 디자인 시공<br>양양군 스마트관광도시 조성사업 참여 (4개 해변 야자수 파라솔 28세트·조형물)</div></div>
-      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-date">2021. 03</div><div class="timeline-event">LG 인화원 협력사 등록</div></div>
-      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-date">2020. 09</div><div class="timeline-event">인천국제공항 협력사 등록</div></div>
-      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-date">2019. 02</div><div class="timeline-event">라온서피리조트 협력사 등록</div></div>
-      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-date">2018. 12</div><div class="timeline-event">OB맥주 협력사 등록</div></div>
-      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-date">2018. 02</div><div class="timeline-event">MBC 협력사 등록</div></div>
-      <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-date">2017. 12</div><div class="timeline-event">드림캐쳐에이젼시 설립</div></div>
-    </div>
-  </div>
+  <p class="tag">(History)</p>
+  <h2 class="big up" style="margin-top:28px"><span>회사 연혁</span></h2>
+  <ul class="hs">
+    <li><b>2024</b><p>양양서핑페스티벌 기획 및 제작<br>AI 크리에이티브 사업 영역 확장</p></li>
+    <li><b>2023</b><p>HDEX Strong Beach @서피비치 <span class="nb">디자인·설계·시공</span><br>양양군 스마트관광도시 파라솔 유지관리</p></li>
+    <li><b>2022</b><p>양양 남대천 스마트하천 조성사업<br>양양군 스마트관광도시 조성사업 참여</p></li>
+    <li><b>2021</b><p>LG 인화원 협력사 등록</p></li>
+    <li><b>2020</b><p>인천국제공항 협력사 등록</p></li>
+    <li><b>2019</b><p>라온서피리조트 협력사 등록</p></li>
+    <li><b>2018</b><p>MBC 협력사 등록 · OB맥주 협력사 등록</p></li>
+    <li><b>2017</b><p>드림캐쳐에이젼시 설립</p></li>
+  </ul>
+</section>
+
+<section id="dojun">
+  <p class="tag">(Video production studio)</p>
+  <h2 class="big up" style="margin-top:28px"><span>도전감</span><span>스튜디오</span></h2>
+  <div class="two"><div class="r txt up">
+    <p><strong>도전감 스튜디오</strong>는 기획과 제작을 함께 하는 영상 스튜디오입니다. 단편영화, 광고, 숏드라마, 뮤직비디오, 애니메이션을 만듭니다.</p>
+    <p>주식회사 도전감 · 대표 김상우</p>
+    <div class="ln"><a class="go" href="https://dojun.net" target="_blank" rel="noopener"><span class="br"><svg><use href="#ar"/></svg></span>dojun.net</a><a class="go" href="https://www.youtube.com/@dojungam" target="_blank" rel="noopener"><span class="br"><svg><use href="#ar"/></svg></span>YouTube</a><a class="go" href="https://www.instagram.com/dojungam.studio/" target="_blank" rel="noopener"><span class="br"><svg><use href="#ar"/></svg></span>Instagram</a></div>
+  </div></div>
+  <ul class="ap">
+    <li><h3>Plan</h3><p>무엇을 누구에게 전할지부터 정합니다. 기획이 서야 제작이 흔들리지 않습니다.</p></li>
+    <li><h3>Produce</h3><p>촬영과 편집의 기본기 위에 작업에 맞는 도구를 고릅니다. 일정과 예산 안에서 완성합니다.</p></li>
+    <li><h3>Prove</h3><p>공개 후의 반응까지 확인하고, 다음 작업의 기준으로 남깁니다.</p></li>
+  </ul>
 </section>
 
 <section id="contact">
-  <div class="container">
-    <div class="reveal"><p class="section-label">Get In Touch</p><h2 class="section-title">오시는 길 · 연락처</h2></div>
-    <div class="contact-grid">
-      <div class="reveal">
-        <ul class="contact-info-list">
-          <li class="contact-info-item"><div class="contact-icon">📍</div><div><div class="contact-label">Address</div><div class="contact-value">경기도 파주시 파주읍 광탄천로 319</div></div></li>
-          <li class="contact-info-item"><div class="contact-icon">✉️</div><div><div class="contact-label">Email</div><div class="contact-value"><a href="mailto:dc@dcagency.co.kr">dc@dcagency.co.kr</a></div></div></li>
-          <li class="contact-info-item"><div class="contact-icon">🌐</div><div><div class="contact-label">Website</div><div class="contact-value"><a href="https://www.dcagency.co.kr" target="_blank">www.dcagency.co.kr</a></div></div></li>
-        </ul>
-      </div>
-      <div class="map-container reveal">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3156.5!2d126.78!3d37.82!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z6rK96riw64-EIO2MjOyjvOyLnCDtjIzso7zsnY0g6rSR7YOE7LKc66GcIDMxOQ!5e0!3m2!1sko!2skr!4v1700000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      </div>
-    </div>
-  </div>
+  <p class="tag">(Contact)</p>
+  <div class="ct up"><h2 class="big"><span>Ready to discuss</span><span>your next project?</span></h2>
+  <a href="mailto:dc@dcagency.co.kr" aria-label="dc@dcagency.co.kr로 메일 보내기"><span class="br"><svg><use href="#ar"/></svg></span></a></div>
+  <div class="ft"><div><strong>Email</strong><a href="mailto:dc@dcagency.co.kr">dc@dcagency.co.kr</a></div><div><strong>Address</strong>경기도 파주시 파주읍<br>광탄천로 319</div></div>
 </section>
+</main>
 
-<footer class="footer">
-  <div class="container">
-    <div class="footer-inner">
-      <div class="footer-logo">DREAM<span>CATCHER</span> AGENCY</div>
-      <div class="footer-copy">© 2017-2026 DreamCatcher Agency. All rights reserved.</div>
-    </div>
-  </div>
-</footer>
+<footer><div class="m">DreamCatcher Agency</div><p>© 2017–2026 DreamCatcher Agency. All rights reserved.</p><a href="#top">Back to top</a></footer>
 
 <script>
-(function(){var c=document.getElementById('particles');for(var i=0;i<30;i++){var p=document.createElement('div');p.className='particle';p.style.left=Math.random()*100+'%';p.style.animationDuration=(8+Math.random()*12)+'s';p.style.animationDelay=Math.random()*10+'s';p.style.width=p.style.height=(1+Math.random()*2)+'px';c.appendChild(p)}})();
-window.addEventListener('scroll',function(){document.getElementById('nav').classList.toggle('scrolled',window.scrollY>60)});
-function toggleMenu(){document.getElementById('navLinks').classList.toggle('open');document.getElementById('navToggle').classList.toggle('active')}
-function closeMenu(){document.getElementById('navLinks').classList.remove('open');document.getElementById('navToggle').classList.remove('active')}
-var obs=new IntersectionObserver(function(e){e.forEach(function(el){if(el.isIntersecting)el.target.classList.add('visible')})},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
-document.querySelectorAll('.reveal').forEach(function(el){obs.observe(el)});
-document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.querySelector(this.getAttribute('href'));if(t)t.scrollIntoView({behavior:'smooth'})})});
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+// 마키: 화면이 넓어도 끊기지 않게 복제
+for(const [id,n] of [['m1',4],['m2',4]]){const e=document.getElementById(id),h=e.innerHTML;e.innerHTML=h.repeat(n);[...e.children].slice(h.split('<span>').length-1).forEach(x=>x.setAttribute('aria-hidden','true'))}
+// 히어로: DC 이니셜 화면과 작업 사진을 번갈아 보여주고, 스크롤하면 풀스크린으로 확대
+const nav=$('nav'),hero=$('.hero'),mark=$('.mark'),pics=$$('.box .pic'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let i=-1,big=false,logo=true;
+const show=e=>{for(const x of [mark,...pics])x.classList.toggle('on',x===e)};
+const step=()=>{logo=big?false:!logo;if(logo)show(mark);else{i=(i+1)%pics.length;show(pics[i])}setTimeout(step,logo?1100:1900)};
+setTimeout(step,1300);
+const size=()=>{const d=hero.offsetHeight-innerHeight;let p=Math.min(1,Math.max(0,scrollY/(d*.86)));p=p*p*(3-2*p);hero.style.setProperty('--p',still?0:p.toFixed(4));big=p>.35;if(big&&logo){logo=false;i=Math.max(i,0);show(pics[i])}nav.classList.toggle('w8',!still&&p>.93&&hero.getBoundingClientRect().bottom>70)};
+addEventListener('scroll',size,{passive:true});addEventListener('resize',size);size();
+// 등장
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+$$('.up').forEach(e=>io.observe(e));
+// 모바일 메뉴
+const mb=$('#mb'),menu=$('#menu'),tog=o=>{menu.classList.toggle('open',o);mb.textContent=o?'Close':'Menu';mb.setAttribute('aria-expanded',o)};
+mb.onclick=()=>tog(!menu.classList.contains('open'));$$('a',menu).forEach(a=>a.addEventListener('click',()=>tog(false)));
+addEventListener('keydown',e=>e.key==='Escape'&&tog(false));
+}
 </script>
 </body>
 </html>
