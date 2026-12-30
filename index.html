@@ -98,9 +98,11 @@ article:hover .ph img:first-child{transform:scale(1.035)}article:hover .ph img+i
 .a4{grid-column:13/25;margin-top:8vw}.a4 .ph{aspect-ratio:5/3}
 .a5{grid-column:1/9}.a5 .ph{aspect-ratio:1/1;background:#fff;border-block:1px solid}.a5 .ph img{object-fit:contain;padding:6%}
 .a6{grid-column:9/25}.a6 .ph{aspect-ratio:16/9}
-.a7{grid-column:5/17}.a7 .ph{aspect-ratio:5/3;background:#fff;border:1px solid}
-.a8{grid-column:17/25;margin-top:6vw}.a8 .ph{aspect-ratio:4/5;background:#000;color:#fff;display:grid;place-items:center;container-type:size}.a8 .ini{font-size:58cqw}
-.a8 .cap{padding-left:20px}
+.a7{grid-column:1/13}.a7 .ph{aspect-ratio:5/3;background:#fff;border:1px solid;border-left:0}.a7 .cap,.a9 .cap{padding-left:var(--g)}
+.a8{grid-column:13/25;margin-top:8vw}.a8 .ph{aspect-ratio:5/3}
+.a9{grid-column:1/17}.a9 .ph{aspect-ratio:16/9}
+.a10{grid-column:17/25;margin-top:6vw}.a10 .ph{aspect-ratio:4/5;background:#000;color:#fff;display:grid;place-items:center;container-type:size}.a10 .ini{font-size:58cqw}
+.a8 .cap,.a10 .cap{padding-left:20px}
 
 /* clients */
 #clients{padding-inline:0}#clients>.tag{padding:0 var(--g) 20px}
@@ -113,6 +115,7 @@ article:hover .ph img:first-child{transform:scale(1.035)}article:hover .ph img+i
 #dojun{background:#000;color:#fff;margin-top:var(--sp);padding-bottom:var(--sp)}
 .ap{margin-top:clamp(64px,8vw,128px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px}
 .ap li{border-top:1px solid;padding-top:16px}.ap h3{font-weight:300;font-size:clamp(34px,4.6vw,76px);letter-spacing:-.05em;line-height:1.1}.ap p{margin-top:clamp(24px,3vw,48px);font-size:16px;line-height:1.7;max-width:26em;color:#c9c9c9}
+.fm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,4vw,64px) 24px;margin-top:clamp(64px,8vw,128px)}.fm .ph{aspect-ratio:16/9;background:#1a1a1a}.fm a:hover img{transform:scale(1.035)}.fm h3{font-size:19px;font-weight:520;line-height:1.35;letter-spacing:-.02em;margin-top:14px}.fm p{font-size:15px;line-height:1.5;color:#c9c9c9}
 .ln{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:36px}
 
 /* contact */
@@ -134,8 +137,8 @@ body{font-size:16px}
 .big span+span{padding-left:.7em}
 .two>.l,.two>.r{grid-column:1/-1}.two>.r{margin-top:36px}
 .st{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 16px}
-.sv,.ap{grid-template-columns:minmax(0,1fr)}.sv li{padding-bottom:40px}.sv h4{margin-top:18px}.ap li{padding-bottom:40px}.ap p{margin-top:14px}
-.wk{display:block}.wk article{margin-top:0}.wk article .ph{aspect-ratio:4/3}.wk .a1 .ph,.wk .a8 .ph{aspect-ratio:4/5}.wk .a5 .ph{aspect-ratio:16/10}.wk .a7 .ph{aspect-ratio:5/3}
+.sv,.ap,.fm{grid-template-columns:minmax(0,1fr)}.sv li{padding-bottom:40px}.sv h4{margin-top:18px}.ap li{padding-bottom:40px}.ap p{margin-top:14px}
+.wk{display:block}.wk article{margin-top:0}.wk article .ph{aspect-ratio:4/3}.wk .a1 .ph,.wk .a10 .ph{aspect-ratio:4/5}.wk .a5 .ph{aspect-ratio:16/10}.wk .a7 .ph{aspect-ratio:5/3}
 .wk article:nth-child(even){margin-left:14vw}.wk article:nth-child(4n+3){margin-right:14vw}
 .wk article .cap{padding:12px var(--g) 52px}.wk article:nth-child(even) .cap{padding-left:0}
 .hs b{grid-column:1/5}.hs p{grid-column:5/13;font-size:16px;padding-top:5px}
@@ -216,7 +219,9 @@ body{font-size:16px}
     <article class="a5"><div class="ph"><img loading="lazy" src="img/festival.jpg" alt="2024 양양서핑페스티벌 체험존 구조물 설계안"></div><div class="cap"><h3>2024 양양서핑페스티벌<sup>05</sup></h3><i>Festival</i><p>서핑 페스티벌 기획 및 무대·구조물 제작</p></div></article>
     <article class="a6"><div class="ph"><img loading="lazy" src="img/mbc.jpg" alt="MBC DMZ POP 콘서트 무대 디자인"></div><div class="cap"><h3>MBC DMZ POP 콘서트<sup>06</sup></h3><i>Stage</i><p>무대 세트 디자인 및 제작</p></div></article>
     <article class="a7"><div class="ph"><img loading="lazy" src="img/lg.jpg" alt="LG 인화원 사내 방송실 디자인"></div><div class="cap"><h3>LG 인화원 사내 방송실<sup>07</sup></h3><i>Interior</i><p>방송실 설계 및 시공</p></div></article>
-    <article class="a8"><div class="ph" aria-hidden="true"><b class="ini">AI</b></div><div class="cap"><h3>AI 크리에이티브 프로덕션<sup>08</sup></h3><i>AI Creative</i><p>생성형 AI 활용 광고영상 제작, 공모전 수상, AI 영화 제작</p></div></article>
+    <article class="a8"><div class="ph"><img loading="lazy" src="img/evz.jpg" alt="에디슨모터스 EVZ 전시 부스 디자인"></div><div class="cap"><h3>에디슨모터스 EVZ 전시<sup>08</sup></h3><i>Exhibition</i><p>전시 부스 디자인 및 시공</p></div></article>
+    <article class="a9"><div class="ph"><img loading="lazy" src="img/resort.jpg" alt="더 앤 리조트 야외풀과 공연장 디자인"></div><div class="cap"><h3>더 앤 리조트 야외풀·공연장<sup>09</sup></h3><i>Design · Construction</i><p>야외 시설 디자인 및 시공</p></div></article>
+    <article class="a10"><div class="ph" aria-hidden="true"><b class="ini">AI</b></div><div class="cap"><h3>AI 크리에이티브 프로덕션<sup>10</sup></h3><i>AI Creative</i><p>생성형 AI 활용 광고영상 제작, 공모전 수상, AI 영화 제작</p></div></article>
   </div>
 </section>
 
@@ -248,6 +253,14 @@ body{font-size:16px}
     <p>주식회사 도전감 · 대표 김상우</p>
     <div class="ln"><a class="go" href="https://dojun.net" target="_blank" rel="noopener"><span class="br"><svg><use href="#ar"/></svg></span>dojun.net</a><a class="go" href="https://www.youtube.com/@dojungam" target="_blank" rel="noopener"><span class="br"><svg><use href="#ar"/></svg></span>YouTube</a><a class="go" href="https://www.instagram.com/dojungam.studio/" target="_blank" rel="noopener"><span class="br"><svg><use href="#ar"/></svg></span>Instagram</a></div>
   </div></div>
+  <ul class="fm">
+    <li><a href="https://www.youtube.com/watch?v=d2q8s_qNaz4" target="_blank" rel="noopener"><div class="ph"><img loading="lazy" src="img/f-covered.jpg" alt=""></div><h3>COVERED</h3><p>단편영화</p></a></li>
+    <li><a href="https://www.youtube.com/watch?v=4yHcny9qZHs" target="_blank" rel="noopener"><div class="ph"><img loading="lazy" src="img/f-hongra.jpg" alt=""></div><h3>붉은 비단 紅羅</h3><p>단편영화 · 티저</p></a></li>
+    <li><a href="https://www.youtube.com/watch?v=30BD3ifOg-M" target="_blank" rel="noopener"><div class="ph"><img loading="lazy" src="img/f-october.jpg" alt=""></div><h3>나의 시월</h3><p>단편영화 · 촬영 · 편집 · 미술</p></a></li>
+    <li><a href="https://www.youtube.com/watch?v=lSzq1DC1ih4" target="_blank" rel="noopener"><div class="ph"><img loading="lazy" src="img/f-gilson.jpg" alt=""></div><h3>길손 발발이</h3><p>숏드라마 · 조선 배경 시리즈 EP01–08</p></a></li>
+    <li><a href="https://www.youtube.com/watch?v=Mratr7ZQE68" target="_blank" rel="noopener"><div class="ph"><img loading="lazy" src="img/f-simcheong.jpg" alt=""></div><h3>전래기술동화</h3><p>숏드라마 · 심청전</p></a></li>
+    <li><a href="https://www.youtube.com/watch?v=WGP-djz6B9s" target="_blank" rel="noopener"><div class="ph"><img loading="lazy" src="img/f-arirang.jpg" alt=""></div><h3>아리랑</h3><p>뮤직비디오</p></a></li>
+  </ul>
   <ul class="ap">
     <li><h3>Plan</h3><p>무엇을 누구에게 전할지부터 정합니다. 기획이 서야 제작이 흔들리지 않습니다.</p></li>
     <li><h3>Produce</h3><p>촬영과 편집의 기본기 위에 작업에 맞는 도구를 고릅니다. 일정과 예산 안에서 완성합니다.</p></li>
