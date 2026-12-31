@@ -279,8 +279,8 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 // 마키: 화면이 넓어도 끊기지 않게 복제
 for(const [id,n] of [['m1',4],['m2',4]]){const e=document.getElementById(id),h=e.innerHTML;e.innerHTML=h.repeat(n);[...e.children].slice(h.split('<span>').length-1).forEach(x=>x.setAttribute('aria-hidden','true'))}
 // 히어로: 스크롤하면 사진이 풀스크린으로 확대되며 팔 전체가 드러난다
-const nav=$('nav'),hero=$('.hero'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const size=()=>{const d=hero.offsetHeight-innerHeight;let p=Math.min(1,Math.max(0,scrollY/(d*.86)));p=p*p*(3-2*p);hero.style.setProperty('--p',still?0:p.toFixed(4));nav.classList.toggle('w8',!still&&p>.93&&hero.getBoundingClientRect().bottom>70)};
+const nav=$('nav'),hero=$('.hero'),sky=$('.a0 .ph'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const size=()=>{const d=hero.offsetHeight-innerHeight;let p=Math.min(1,Math.max(0,scrollY/(d*.86)));p=p*p*(3-2*p);hero.style.setProperty('--p',still?0:p.toFixed(4));const r=sky.getBoundingClientRect();nav.classList.toggle('w8',(!still&&p>.5&&hero.getBoundingClientRect().bottom>70)||(r.top<38&&r.bottom>38))};
 addEventListener('scroll',size,{passive:true});addEventListener('resize',size);size();
 // 등장
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
