@@ -120,13 +120,15 @@ article:hover .ph img:first-child{transform:scale(1.035)}article:hover .ph img+i
 /* contact */
 #contact{padding-bottom:var(--g)}
 .ct{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-top:28px}
-.ct .br{width:clamp(84px,9vw,140px);height:clamp(84px,9vw,140px);background-size:16px 2px,2px 16px,16px 2px,2px 16px,16px 2px,2px 16px,16px 2px,2px 16px}.ct .br svg{width:42%;height:42%;stroke-width:1.2}
+.ct .br{width:clamp(132px,13vw,200px);height:clamp(84px,9vw,140px);background-size:16px 2px,2px 16px,16px 2px,2px 16px,16px 2px,2px 16px,16px 2px,2px 16px}.ct .br svg{width:.8em;height:.8em;stroke-width:1.8}.ct a:hover>.br{transform:none}.ct a:hover>.br svg{transform:translateX(.15em)}.ct .br{display:flex;align-items:center;justify-content:center;gap:.28em;font-size:clamp(28px,3vw,46px);letter-spacing:-.04em;line-height:1}.ct .br b{font-weight:500}
 .ft{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:40px 24px;margin-top:clamp(80px,10vw,160px);font-size:16px;line-height:1.6}
-.ft div:nth-child(1){grid-column:7/10}.ft div:nth-child(2){grid-column:10/13}.ft strong{display:block;margin-bottom:6px;font-weight:520}.ft a:hover{text-decoration:underline;text-underline-offset:4px}
+.ft div:nth-child(1){grid-column:4/7}.ft div:nth-child(2){grid-column:7/10}.ft div:nth-child(3){grid-column:10/13}.ft strong{display:block;margin-bottom:6px;font-weight:520}.ft a:hover{text-decoration:underline;text-underline-offset:4px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 32px;padding:clamp(80px,10vw,160px) var(--g) 28px;font-size:14px}
 footer .m{display:flex;align-items:center;gap:14px;font-size:clamp(24px,2.6vw,40px);font-weight:500;letter-spacing:-.045em;line-height:1}
 footer a{display:inline-flex;min-height:44px;align-items:center;font-weight:520}
 
+/* 제목 굵기는 첫 화면(500)에 맞춘다 */
+.big,.mq div,.st b,.sv h3,.hs b,.ap h3,.c6 b{font-weight:500}.q{font-weight:400}
 @media(max-width:1000px){nav ul,nav .c{display:none}nav button{display:block}}
 @media(max-width:760px){
 body{font-size:16px}
@@ -144,7 +146,7 @@ body{font-size:16px}
 .b4,.c2,.c4,.a10{margin:0 0 0 14vw}.b4 .cap,.c2 .cap,.c4 .cap,.a10 .cap{padding-left:0}.b3,.c1{margin-right:14vw}.b5 .ph,.c3 .ph{aspect-ratio:16/10!important}.a10 .ph{aspect-ratio:4/5!important}.c6 .ph{aspect-ratio:4/3!important}.c6 b{font-size:27cqw}.c6 br{display:block}
 .hs b{grid-column:1/5}.hs p{grid-column:5/13;font-size:16px;padding-top:5px}
 .ct{flex-direction:column;align-items:flex-start}
-.ft div:nth-child(1),.ft div:nth-child(2){grid-column:1/-1}
+.ft div:nth-child(n){grid-column:1/-1}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .up{opacity:1;transform:none}}
 </style>
@@ -286,8 +288,8 @@ body{font-size:16px}
 <section id="contact">
   <p class="tag">(Contact)</p>
   <div class="ct up"><h2 class="big"><span>Ready to discuss</span><span>your next project?</span></h2>
-  <a href="mailto:dc@dcagency.co.kr" aria-label="dc@dcagency.co.kr로 메일 보내기"><span class="br"><svg><use href="#ar"/></svg></span></a></div>
-  <div class="ft"><div><strong>Email</strong><a href="mailto:dc@dcagency.co.kr">dc@dcagency.co.kr</a></div><div><strong>Address</strong>경기도 파주시 파주읍<br>광탄천로 319</div></div>
+  <a href="https://ig.me/m/kidult_sangwoo" target="_blank" rel="noopener" aria-label="인스타그램 DM 보내기"><span class="br"><b>DM</b><svg><use href="#ar"/></svg></span></a></div>
+  <div class="ft"><div><strong>Instagram DM</strong><a href="https://ig.me/m/kidult_sangwoo" target="_blank" rel="noopener">@kidult_sangwoo</a></div><div><strong>Email</strong><a href="mailto:dc@dcagency.co.kr">dc@dcagency.co.kr</a></div><div><strong>Address</strong>경기도 파주시 파주읍<br>광탄천로 319</div></div>
 </section>
 </main>
 
